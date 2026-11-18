@@ -34,7 +34,7 @@ Your lender does. The seller sets the asking price, but the lender sizes your lo
 - Two points of extra vacancy on $225,000 of gross rent cut that loan by about $44,000. Half a point of rate cuts it by about $66,000.
 - Your walkaway price is your maximum loan plus the cash you will put in after setting aside reserves.
 
-Two weeks before closing, a lender cut my client's loan and left him $145,000 short. The building had not changed. The rents had not changed. One assumption in the lender's spreadsheet had.
+Two weeks before closing, a lender cut my client's loan and left him $145,000 short. The building had not changed. The rents had not changed. Two assumptions in the lender's spreadsheet had.
 
 I have worked in real estate full time since 1997 and part time since 1973, and I work with apartment building buyers and owners across the DC metro. Here is the trap, and here is how I help a buyer plan for it.
 
