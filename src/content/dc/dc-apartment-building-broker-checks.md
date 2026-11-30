@@ -60,7 +60,7 @@ Small errors compound fast. If one unit is carried $500 a month too high, that i
 The trailing twelve months (T-12) should show revenue and expenses in enough detail to tie back to general-ledger entries, utility bills, and bank deposits. The biggest NOI gains usually sit in the expense column, because it is the part you control. I look at:
 
 - Insurance, utilities, repairs, payroll, and management costs, line by line.
-- Property taxes. DC's [Office of the Chief Financial Officer](https://cfo.dc.gov/page/tax-rates-and-revenues-property-taxes) lists Class 1, residential real property including multifamily, at $0.85 per $100 of assessed value. A commercial component can fall under a different class, so I confirm how the property is classified before I underwrite it.
+- Property taxes. For tax year 2027, DC's [Office of Tax and Revenue](https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/page_content/attachments/TY%202027%20ARM-Final_0.pdf) treats a typical entirely residential apartment building as Class 1A. It is taxed at $0.85 per $100 of taxable assessed value. For a mixed-use building, DC [apportions the assessed value](https://code.dccouncil.gov/us/dc/council/code/sections/47-813#%28f%29) among the classes. The residential portion can be Class 1A and the commercial portion Class 2, so I confirm the allocation on the property's assessment before I underwrite it.
 - One-time repairs, nonrecurring legal costs, and any month that distorts the year.
 - Vacancy, bad debt, and turnover costs.
 
@@ -85,13 +85,19 @@ Cap rates are judgment-based inputs, not guarantees. Here is a hypothetical, for
 
 An exit strategy is a comparison of scenarios, each with its capital need, timing, and risk. Mine are built from your documents. They typically weigh a sale on current operations, a short hold to fix what a buyer would discount, a refinance and hold, and a repositioning plan where the numbers support one.
 
-In DC, the sale scenario has to account for the Tenant Opportunity to Purchase Act (TOPA) and rent stabilization, which add process and timing a buyer will price in. Virginia has no TOPA, and Maryland rules depend on the county, so the jurisdiction changes the plan. I lay out the sequence before you list, as covered in [selling a DC apartment building and TOPA timing](https://apartmentwealthnavigator.com/insights/selling-dc-apartment-building-topa/).
+In DC, the sale scenario has to account for the Tenant Opportunity to Purchase Act (TOPA) and rent stabilization, which add process and timing a buyer will price in.
+
+Virginia has no general DC-style tenant purchase right for an ordinary apartment building sale. Specific rights apply in some settings, such as [condominium conversions](https://law.lis.virginia.gov/vacode/title55.1/chapter19/section55.1-1982/), [manufactured home parks](https://law.lis.virginia.gov/vacode/title55.1/chapter13/section55.1-1308.3/), and certain publicly supported housing. Maryland gives qualifying tenants a [statewide right of first offer and right of first refusal](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-119) in properties with three or fewer units, subject to exceptions. Local multifamily rules apply too. [Montgomery County's rule](https://apps.montgomerycountymd.gov/ccllims/DownloadFilePage?FileName=2816_1_25502_Bill_38-23E_Enacted_20240213.pdf) generally covers properties with four or more rental units. [Prince George's County's program](https://www.princegeorgescountymd.gov/departments-offices/housing-community-development/new-development-and-preservation/county-right-first-refusal-program-multifamily-rental-properties) covers qualifying properties with 20 or more.
+
+The jurisdiction changes the plan, so confirm which rules apply to your building with your attorney. I lay out the sequence before you list, as covered in [selling a DC apartment building and TOPA timing](https://apartmentwealthnavigator.com/insights/selling-dc-apartment-building-topa/).
 
 If a refinance is on the table, what local lenders expect shapes how much stabilized NOI and debt-service capacity you need to show. Deed transfer and recordation taxes, which the [DC Office of Tax and Revenue](https://otr.cfo.dc.gov/page/rod-faqs) explains, are transaction-cost categories to identify early. Your title company handles closing and settlement, and your tax advisor should confirm your own figures.
 
 ## Which credentials and experience should a DC apartment building broker bring?
 
-Look for a license in good standing, plus proof of small multifamily underwriting. The license is the floor. The [DC Real Estate Commission](https://dlcp.dc.gov/page/real-estate-commission) sets the broker standard at 135 hours of approved prelicensing education, two years as a licensed salesperson immediately before applying, and the broker examination. You can verify any license through the District's licensing system. None of that tells you whether the person can underwrite a 12-unit building.
+Look for a license in good standing, plus proof of small multifamily underwriting. The license is the floor. On the standard examination route, the [DC Real Estate Commission](https://dlcp.dc.gov/page/real-estate-commission) lists 135 hours of approved prelicensing education and passing scores on both the national and DC portions of the broker exam. The [experience statute](https://code.dccouncil.gov/us/dc/council/code/sections/47-2853.162) allows two years of active, licensed experience as a broker or salesperson, in DC or elsewhere, immediately before applying, or equivalent experience the licensing board accepts. Licensing by endorsement has its own requirements.
+
+Verify a D.C. real estate broker's license through the Department of Licensing and Consumer Protection's [Occupational and Professional Licensing License Search](https://dlcp.dc.gov/service/occupational-and-professional-licensing-opl). None of that tells you whether the person can underwrite a 12-unit building.
 
 Here is what I bring:
 
