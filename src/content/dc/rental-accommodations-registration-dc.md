@@ -14,13 +14,13 @@ faq:
   - question: "What DC rental-registration records will a lender ask for?"
     answer: "A lender may ask for the recorded deed, the certificate of occupancy where it applies, the current Basic Business License, and the RAD registration or exemption record. These are the same documents the RAD Form 1 instructions call for. I'd also expect questions about whether they agree with the rent roll, so reconcile them first."
   - question: "Is a Basic Business License the same thing as RAD registration?"
-    answer: "No. They are separate records handled by different agencies. DLCP issues the Basic Business License, and DHCD's Rental Accommodations Division handles the registration. For an apartment the two steps are linked, since the DHCD-stamped RAD form goes back to DLCP for license issuance. A record at one agency does not cure a gap at the other."
+    answer: "No. They are separate records handled by different agencies. DLCP issues the Basic Business License, and DHCD's Rental Accommodations Division handles the registration. For an apartment, apply for the Basic Business License through DLCP and complete the separate rental registration through DHCD's RentRegistry. Confirm with DLCP and RAD how they want the filings sequenced for your application. A record at one agency does not cure a gap at the other."
   - question: "How can I verify whether a DC rental accommodation is registered?"
     answer: "Check the District's RentRegistry system for the registration record and DLCP's SCOUT database for business licensing. Save a dated copy of what you find. If the record doesn't match your deed or rent roll, flag it for correction before a lender or buyer sees it."
   - question: "Does a DC rental registration transfer automatically when the property is sold?"
-    answer: "Don't assume it does. Confirm with DHCD's Rental Accommodations Division, or with a DC real estate attorney, how the registration is handled after a change in ownership. Make sure the new owner's deed, license, and registration records line up once the sale closes."
+    answer: "When ownership of a registered DC rental accommodation changes, the new housing provider must file a new Registration or Claim of Exemption within 30 days. The new owner should verify the basis for any exemption it claims and provide the required notice to tenants. Make sure the new owner's deed, license, and registration records line up once the sale closes."
   - question: "Are short-term rentals registered differently from ordinary DC rental housing?"
-    answer: "Treat them as a separate track. Short-term-rental records are kept apart from ordinary rental documentation. DLCP directs users to verify licensing through SCOUT, and its guidance calls for booking records to be kept for two years. Keep that documentation separate from your long-term rental file, and verify the status of any 2026 legislation before relying on it."
+    answer: "Treat them as a separate track. Short-term-rental records are kept apart from ordinary rental documentation. DLCP directs users to verify licensing through SCOUT, and DC law requires hosts to keep records of each booking for two years. Keep that documentation separate from your long-term rental file. As of November 30, 2026, neither of the pending short-term-rental bills, B26-0647 and B26-0368, had become law, so recheck their status before relying on either."
 ---
 
 <!-- audience: apartment building owners; website: true -->
@@ -51,7 +51,9 @@ Your next lender and your next buyer price the building on documents they can ve
 
 The District requires rental housing to be licensed by DLCP, inspected for housing-code compliance by the Department of Buildings, and registered with RAD, according to the [DHCD guide to registering a rental accommodation](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2025-11-17%20How%20to%20Register%20a%20Rental%20Accommodation.pdf). The same guide directs housing providers to obtain a Basic Business License and then register through the District's RentRegistry system.
 
-For an apartment, the order matters. DLCP's [housing business page](https://dlcp.dc.gov/page/housing-business) explains that the applicant registers with DHCD after DLCP accepts the Basic Business License application. The applicant then returns the DHCD-stamped RAD form to DLCP for license issuance. The license and the registration depend on each other, but they are not the same record.
+For an apartment, the two filings are linked. DLCP's [housing business page](https://dlcp.dc.gov/page/housing-business) describes returning a stamped RAD form before the license issues. DHCD's [rent registration fact sheet](https://dhcd.dc.gov/publication/rent-registration-process-fact-sheet) calls for an issued, valid Basic Business License when you register. [14 DCMR 4102.5](https://rhc.dc.gov/sites/default/files/dc/sites/rhc/publication/attachments/RHC%20Final%20Rulemaking%20Dec2021-publication.pdf) requires a copy of the housing business license with the registration.
+
+Apply for the apartment Basic Business License through DLCP and complete the separate rental registration through DHCD's RentRegistry. Confirm with DLCP and RAD how they want the filings sequenced for your application. The license and the registration depend on each other, but they are not the same record.
 
 ### Why a reviewer from outside DC needs the details spelled out
 
@@ -79,11 +81,17 @@ Use the official systems, not your memory or an old PDF. RentRegistry is the reg
 
 ### What about the fee?
 
-DLCP's [rental accommodations registration page](https://dlcp.dc.gov/service/rental-accommodations-registration-form-details-0) lists a RAD registration fee of $43 per unit per two-year license period, in addition to applicable license, application and endorsement fees. Check the page for the current amount before you budget, and don't treat it as the complete cost of anything. Who bears transaction-related costs in a sale or refinance depends on your contract and the closing instructions. Read both, then confirm with your closing agent, whether that is a title company or a real estate attorney.
+Where it applies, [DC law](https://code.dccouncil.gov/us/dc/council/code/sections/42-3504.01) sets the rental unit fee at $30 per rental unit per year, or $60 per unit for a two-year term. That is in addition to the Basic Business License fee. DLCP collects it when you apply for or renew the license. Check DLCP's [current fee schedule](https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees) before you budget, and don't treat it as the complete cost of anything.
+
+Who bears transaction-related costs in a sale or refinance depends on your contract and the closing instructions. Read both, then confirm with your closing agent, whether that is a title company or a real estate attorney.
 
 ### Where do short-term rentals fit?
 
-They are a separate record. DLCP's [short-term-rental guidance](https://dlcp.dc.gov/page/operating-short-term-rental-district-columbia) directs users to verify licensing through SCOUT and calls for booking records to be kept for two years. DLCP also [announced new short-term-rental legislation](https://dlcp.dc.gov/release/mayor-bowser-announces-new-short-term-rental-legislation-create-more-economic-opportunities) in 2026. Verify whether any measure has been enacted, and when it takes effect, before you describe it to a lender or buyer as current law. If any unit in your building has short-term use, keep that documentation apart from the long-term rental file.
+They are a separate record. DLCP's [short-term-rental guidance](https://dlcp.dc.gov/page/operating-short-term-rental-district-columbia) directs users to verify licensing through SCOUT. [DC law](https://code.dccouncil.gov/us/dc/council/code/sections/30-201.06#%28c%29) requires hosts to keep records of each booking for two years and make them available to the department on request during reasonable hours.
+
+DLCP also [announced new short-term-rental legislation](https://dlcp.dc.gov/release/mayor-bowser-announces-new-short-term-rental-legislation-create-more-economic-opportunities) in 2026. As of November 30, 2026, the mayor's bill, [B26-0647](https://lims.dccouncil.gov/Legislation/B26-0647), remained a proposal. A separate bill, [B26-0368](https://lims.dccouncil.gov/Legislation/B26-0368), advanced through committee in November and was also pending. Neither had become law.
+
+This post relies on the existing primary-residence licensing rules in [Title 30, Chapter 2 of the DC Code](https://code.dccouncil.gov/us/dc/council/code/titles/30/chapters/2/index.full.html). Recheck the status of both bills before you describe either one to a lender or buyer as current law. If any unit in your building has short-term use, keep that documentation apart from the long-term rental file.
 
 ## How do you reconcile these records with the rent roll before underwriting?
 
@@ -101,7 +109,13 @@ Put the registration, license, deed and occupancy records side by side with your
 
 ### What do you do when the records don't match?
 
-Flag it, then decide who fixes it. Typical flags are name variations, missing units, expired licenses, outdated ownership and a rent roll that doesn't match the registered accommodation. Some of these are clerical, and the agency can correct them. Others, like a unit count that differs from the certificate of occupancy, can raise questions I can't answer for you. Take those to a DC real estate attorney or the agency itself.
+Flag it, then decide who fixes it. Typical flags are name variations, missing units, expired licenses, outdated ownership and a rent roll that doesn't match the registered accommodation. RAD has a process for correcting minor defects in a filed registration. If RAD gives you formal notice of a defect, you generally have 30 days to correct it, under [14 DCMR 4102 and 4104](https://rhc.dc.gov/sites/default/files/dc/sites/rhc/publication/attachments/RHC%20Final%20Rulemaking%20Dec2021-publication.pdf).
+
+Check a name discrepancy against the recorded deed. An omitted rental unit requires a review of the registration. Take an expired license to DLCP through its [license renewal process](https://dlcp.dc.gov/BBLRenewalOverview).
+
+Outdated ownership has a firm deadline. When ownership of a registered DC rental accommodation changes, the new housing provider must file a new Registration or Claim of Exemption within 30 days, under [14 DCMR 4101.6 and 4103.2](https://rhc.dc.gov/sites/default/files/dc/sites/rhc/publication/attachments/RHC%20Final%20Rulemaking%20Dec2021-publication.pdf) and [DC Code § 42-3502.05](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.05). The new owner should verify the basis for any exemption it claims and provide the required notice to tenants.
+
+Other flags, like a unit count that differs from the certificate of occupancy, can raise questions I can't answer for you. Take those to a DC real estate attorney or the agency itself.
 
 Don't wait for underwriting to find them. The official materials don't set a universal review deadline for lenders or buyers. How long a fix takes depends on whether ownership, licensing, occupancy or unit-count records need correction. The practical order is to pull current records, reconcile them, identify discrepancies, and resolve or document each one before the file reaches final underwriting or closing review.
 
@@ -127,7 +141,7 @@ A lender may ask for the recorded deed, the certificate of occupancy where it ap
 
 ### Is a Basic Business License the same thing as RAD registration?
 
-No. They are separate records handled by different agencies. DLCP issues the Basic Business License, and DHCD's Rental Accommodations Division handles the registration. For an apartment the two steps are linked, since the DHCD-stamped RAD form goes back to DLCP for license issuance. A record at one agency does not cure a gap at the other.
+No. They are separate records handled by different agencies. DLCP issues the Basic Business License, and DHCD's Rental Accommodations Division handles the registration. For an apartment, apply for the Basic Business License through DLCP and complete the separate rental registration through DHCD's RentRegistry. Confirm with DLCP and RAD how they want the filings sequenced for your application. A record at one agency does not cure a gap at the other.
 
 ### How can I verify whether a DC rental accommodation is registered?
 
@@ -135,11 +149,11 @@ Check the District's RentRegistry system for the registration record and DLCP's 
 
 ### Does a DC rental registration transfer automatically when the property is sold?
 
-Don't assume it does. Confirm with DHCD's Rental Accommodations Division, or with a DC real estate attorney, how the registration is handled after a change in ownership. Make sure the new owner's deed, license, and registration records line up once the sale closes.
+When ownership of a registered DC rental accommodation changes, the new housing provider must file a new Registration or Claim of Exemption within 30 days. The new owner should verify the basis for any exemption it claims and provide the required notice to tenants. Make sure the new owner's deed, license, and registration records line up once the sale closes.
 
 ### Are short-term rentals registered differently from ordinary DC rental housing?
 
-Treat them as a separate track. Short-term-rental records are kept apart from ordinary rental documentation. DLCP directs users to verify licensing through SCOUT, and its guidance calls for booking records to be kept for two years. Keep that documentation separate from your long-term rental file, and verify the status of any 2026 legislation before relying on it.
+Treat them as a separate track. Short-term-rental records are kept apart from ordinary rental documentation. DLCP directs users to verify licensing through SCOUT, and DC law requires hosts to keep records of each booking for two years. Keep that documentation separate from your long-term rental file. As of November 30, 2026, neither of the pending short-term-rental bills, B26-0647 and B26-0368, had become law, so recheck their status before relying on either.
 
 **About Shafiq Hirani**
 
@@ -149,15 +163,4 @@ RE/MAX Distinctive Commercial · (202) 290-1055
 
 Equal Housing Opportunity. Shafiq Hirani is licensed in Washington DC, Virginia, and Maryland; CCIM, MBA, Professional Engineer. This article is general information, not legal, tax, or financial advice. Confirm your own records and numbers with your closing agent, attorney, tax advisor, or lender.
 
-**Sources:** [DHCD, How to Register a Rental Accommodation](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2025-11-17%20How%20to%20Register%20a%20Rental%20Accommodation.pdf). [DLCP, Housing Business](https://dlcp.dc.gov/page/housing-business). [RAD Form 1 Instructions](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/RAD%20Form%201%20Instructions%20Registration%20or%20Claim%20of%20Exemption%20v2.pdf). [RAD Form 1, Registration or Claim of Exemption](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/RAD%20Form%201%20Registration%20or%20Claim%20of%20Exemption_0.pdf). [DLCP, Rental Accommodations Registration Form Details](https://dlcp.dc.gov/service/rental-accommodations-registration-form-details-0). [DLCP, Operating a Short-Term Rental in the District of Columbia](https://dlcp.dc.gov/page/operating-short-term-rental-district-columbia). [DLCP, new short-term-rental legislation announcement](https://dlcp.dc.gov/release/mayor-bowser-announces-new-short-term-rental-legislation-create-more-economic-opportunities).
-
-<!--
-REVIEW NOTES FOR SHAFIQ (delete before publishing)
-Source: AiM Blog Engine draft f019ccbb-b9b4-4627-b753-863810213ec6 (slug rental-accommodations-registration-dc, collection dc, created November 30, 2026).
-1. Bio: "more than 35 years in real estate" replaced with the 1997 / 1973 line. Associate Broker role, 4 to 50 unit line and credentials matched to the other November 30 draft.
-2. Hero: AiM alt text named a Northern Virginia records counter. Replaced with a plain DC building exterior alt. Real cover still to be made.
-3. No CoStar or closed-sale figures in this post. Nothing removed for unit scope.
-4. Softened: "Many of my clients bring lenders or buyers who are used to Northern Virginia files" now reads "Some lenders and buyers who look at DC buildings are used to Northern Virginia files" (unverified client claim).
-5. Check with a DC attorney: the $43 per unit per two-year fee, the DLCP/DHCD license-registration order, the two-year short-term-rental booking-record rule, the status of the 2026 short-term-rental legislation, how registration is handled after a sale, and the line that clerical mismatches can be corrected by the agency (no cited source says so).
-6. Voice: voice-guardian 9/10 after edits (revision 2, November 30, 2026).
--->
+**Sources:** [DHCD, How to Register a Rental Accommodation](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2025-11-17%20How%20to%20Register%20a%20Rental%20Accommodation.pdf). [DLCP, Housing Business](https://dlcp.dc.gov/page/housing-business). [RAD Form 1 Instructions](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/RAD%20Form%201%20Instructions%20Registration%20or%20Claim%20of%20Exemption%20v2.pdf). [RAD Form 1, Registration or Claim of Exemption](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/RAD%20Form%201%20Registration%20or%20Claim%20of%20Exemption_0.pdf). [DC Code § 42-3504.01](https://code.dccouncil.gov/us/dc/council/code/sections/42-3504.01). [DLCP, License and Corporate Filing Fees](https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees). [DHCD, Rent Registration Process Fact Sheet](https://dhcd.dc.gov/publication/rent-registration-process-fact-sheet). [Rental Housing Commission, Final Rulemaking, 14 DCMR Chapter 41](https://rhc.dc.gov/sites/default/files/dc/sites/rhc/publication/attachments/RHC%20Final%20Rulemaking%20Dec2021-publication.pdf). [DC Code § 42-3502.05](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.05). [DC Code § 30-201.06](https://code.dccouncil.gov/us/dc/council/code/sections/30-201.06#%28c%29). [DLCP, Operating a Short-Term Rental in the District of Columbia](https://dlcp.dc.gov/page/operating-short-term-rental-district-columbia). [DLCP, new short-term-rental legislation announcement](https://dlcp.dc.gov/release/mayor-bowser-announces-new-short-term-rental-legislation-create-more-economic-opportunities). [Council of the District of Columbia, B26-0647](https://lims.dccouncil.gov/Legislation/B26-0647). [Council of the District of Columbia, B26-0368](https://lims.dccouncil.gov/Legislation/B26-0368).
