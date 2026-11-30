@@ -11,14 +11,14 @@ coverAlt: "A paper rent ledger open on a wooden table beside brass calipers, a r
 faq:
   - question: "How can I tell whether a DC apartment building is rent-controlled or exempt?"
     answer: "Check each unit's registration or exemption claim in RentRegistry and ask the owner for the documents supporting any exemption. Units in one building can have different statuses, so a building-level label isn't enough. DHCD can confirm what is on file."
-  - question: "Does an unregistered DC rental unit automatically become rent-controlled?"
-    answer: "DHCD's registration guidance says an unregistered rental accommodation is legally and automatically rent-stabilized until the owner complies with registration requirements. Confirm how that applies to a specific unit with a DC attorney. Either way, I treat a missing filing as an income risk, not paperwork."
+  - question: "What happens if a DC rental unit isn't properly registered?"
+    answer: "In a private apartment building covered by the Rental Housing Act, a housing provider that fails to register properly generally can't raise the rent or rely on a rent-stabilization exemption until 90 days after proper registration. A unit that may qualify for an exemption still needs a valid exemption claim where the rules require one. Confirm how that applies to a specific unit with a DC attorney. Either way, I treat a missing filing as an income risk, not paperwork."
   - question: "Can a buyer rely on the seller's current rent roll if the rent history is incomplete?"
     answer: "No. A rent roll is a summary, and it doesn't prove registration status, lawful increases or what tenants actually pay. If rent history is incomplete, a careful buyer models a lower supportable rent and asks for seller representations on the open items."
   - question: "Can a DC owner raise rents above the annual cap after renovations or capital improvements?"
     answer: "Possibly, through a process. The Rental Housing Commission identifies petitions for capital improvements, changes in services or facilities, hardship, substantial rehabilitation and voluntary agreements as routes to a larger increase. Each has its own requirements, so don't underwrite a higher rent until the petition and decision are in hand."
   - question: "How far back can a DC tenant challenge a rent increase?"
-    answer: "Once a year, a tenant can request the amount and basis of each rent increase for the prior three years, per the Tenant Bill of Rights. How far back a formal challenge can reach is a legal question, so confirm it with your attorney and keep complete increase records either way."
+    answer: "Once per calendar year, a tenant can request in writing the amount and basis of each rent increase from the preceding three years on which the current rent is based, under DC Code § 42-3502.22. The housing provider has 10 business days to respond. How far back a formal challenge can reach is a legal question, so confirm it with your attorney and keep complete increase records either way."
 ---
 
 <!-- audience: apartment building owners; collection: dc; website: true -->
@@ -32,9 +32,9 @@ DC rent stabilization records decide how much of an apartment building's income 
 ## Key takeaways
 
 - A buyer values the income you can document, not the income on the rent roll. At a hypothetical 7% cap rate, every $1,000 of annual income you can't document costs about $14,300 of value.
-- DHCD's registration guidance says an unregistered DC rental unit is treated as rent-stabilized until the owner complies with registration requirements.
-- For the rent control year running May 1, 2026 through April 30, 2027, the published cap is 4.1%, and 2.1% for tenants who qualify under the elderly or disability provisions.
-- A tenant can request the amount and basis of each rent increase for the prior three years, so your notices and calculations need to exist before anyone asks.
+- In a private DC apartment building covered by the Rental Housing Act, a housing provider that fails to register properly generally can't raise the rent or rely on a rent-stabilization exemption until 90 days after proper registration.
+- For standard increases effective May 1, 2026 through April 30, 2027, the cap on covered units is 4.1% for most rent-controlled tenants and 2.1% for qualifying older tenants and tenants with disabilities who have registered that status with the Rent Administrator.
+- Once per calendar year, a tenant can request in writing the amount and basis of each increase from the preceding three years, and you have 10 business days to respond. Your notices and calculations need to exist before anyone asks.
 - A building-level statement that the property is "exempt" is not proof. Registration and rent history have to be checked unit by unit.
 
 ## Which DC rent stabilization records should you verify first?
@@ -43,19 +43,21 @@ Start with registration status in RentRegistry, then the rent increase history, 
 
 ### Registration and exemption status
 
-All DC rental housing must be registered with the Rental Accommodations Division and licensed by the Department of Licensing and Consumer Protection, according to the [DC Department of Housing and Community Development](https://dhcd.dc.gov/rentcontrol). A registration or claim of exemption generally has to be filed within 30 days of acquiring or offering a unit, using the form described in the [RAD Form 1 instructions](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/RAD%20Form%201%20Instructions%20Registration%20or%20Claim%20of%20Exemption%20v2.pdf). DHCD also moved registration and exemption claims into [RentRegistry](https://dhcd.dc.gov/page/rentregistry-rent-control-database) and required housing providers to re-register, so confirm every unit actually shows up there.
+All DC rental housing must be registered with the Rental Accommodations Division and licensed by the Department of Licensing and Consumer Protection, according to the [DC Department of Housing and Community Development](https://dhcd.dc.gov/rentcontrol). For a property subject to registration, the owner must file a registration or claim of exemption within 30 days of acquiring ownership of, or offering for rent, a covered housing accommodation or rental unit, per the [RAD Form 1 instructions](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/RAD%20Form%201%20Instructions%20Registration%20or%20Claim%20of%20Exemption%20v2.pdf). The filing goes through [RentRegistry](https://dhcd.dc.gov/page/rentregistry-rent-control-database). DHCD required housing providers subject to registration to re-register there, including providers with rent-stabilization exemptions, and lists November 29, 2025 as the transition deadline. Confirm every unit actually shows up there.
 
-This is where income gets decided. DHCD's [registration guidance](https://dhcd.dc.gov/sites/default/files/dc/sites/dhcd/publication/attachments/2025-11-17%20How%20to%20Register%20a%20Rental%20Accommodation.pdf) states that an unregistered rental accommodation is legally and automatically rent-stabilized until the owner complies. An owner who believes a unit is exempt, but never filed the claim, may be carrying a rent the unit can't support. Ask a DC attorney how that guidance applies to your units.
+This is where income gets decided. In a private apartment building covered by the Rental Housing Act, a housing provider that fails to register properly generally can't raise the rent or rely on a rent-stabilization exemption until 90 days after proper registration. That comes from DHCD's [rent registration fact sheet](https://dhcd.dc.gov/publication/rent-registration-process-fact-sheet) and the Rental Housing Commission's [rules at 14 DCMR 4101.8 and 4106](https://rhc.dc.gov/sites/default/files/dc/sites/rhc/publication/attachments/RHC%20Final%20Rulemaking%20Dec2021-publication.pdf). A unit that may qualify for an exemption still needs a valid exemption claim where the rules require one. An owner who believes a unit is exempt, but never filed the claim, may be carrying a rent the unit can't support. Ask a DC attorney how those rules apply to your units.
 
-Exempt units may need a paper trail too. A 2026 measure described in the [DC Register](https://dcregs.dc.gov/Common/DCR/Issues/IssueCategoryList.aspx?DownloadFile=%7B6896DBC5-39B1-4D4E-9FC3-8D549276518B%7D) would require owners of exempt rental accommodations to report current rent, rent for each of the prior two calendar years, and information on utilities, services and appliances. Confirm the operative text and status with DHCD before you rely on it.
+Exempt units need a paper trail too. [D.C. Law 26-136](https://code.dccouncil.gov/us/dc/council/laws/26-136) took effect June 11, 2026 and is scheduled to expire January 22, 2027. It requires owners claiming a covered exemption to provide, at registration, each unit's current monthly rent, the monthly rent charged in each of the previous two calendar years, and information about utilities, facilities, services and appliances. The requirement applies at registration only. Because the law is temporary, confirm its current status with DHCD before you file.
 
 ### Rent increase history
 
-For rent-controlled units, an increase generally requires proper licensing and registration, substantial housing-code compliance, and no increase in the preceding 12 months, per the [DC Tenant Bill of Rights](https://ota.dc.gov/sites/default/files/2026-09/2026.09.25_TBR_Revision_Final%5B1%5D.pdf). The Office of the Tenant Advocate reports the [2026 caps](https://ota.dc.gov/release/rhc-publishes-new-rent-increase-caps-21-elderlydisability-tenants-41-other-rent-controlled) for the rent control year May 1, 2026 through April 30, 2027 as 4.1% for most tenants and 2.1% for qualifying elderly or disabled tenants. Those are rent control year caps. They are not a market rent growth assumption, and they don't automatically apply to a properly exempt unit.
+A standard increase in an occupied rent-controlled unit has conditions under [DC Code § 42-3502.08](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.08). The accommodation must be properly registered. The housing provider must be properly licensed, and the manager registered where required. The unit and common areas must be in substantial housing-code compliance, subject to the statutory exception for tenant-caused conditions. The increase also needs proper notice and, generally, a full 12 months since the last increase. A separate vacancy rule can apply.
+
+The Office of the Tenant Advocate reports the [2026 caps](https://ota.dc.gov/release/rhc-publishes-new-rent-increase-caps-21-elderlydisability-tenants-41-other-rent-controlled) for standard increases effective May 1, 2026 through April 30, 2027. The cap is 4.1% for most rent-controlled tenants and 2.1% for qualifying older tenants and tenants with disabilities who have registered that status with the Rent Administrator, under [DC Code § 42-3502.05](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.05). Those caps apply to covered units. They are not a market rent growth assumption. A properly exempt unit may carry separate lease, subsidy or affordability restrictions.
 
 The ordinary cap isn't the only path. The [Rental Housing Commission](https://rhc.dc.gov/page/rent-adjustments) identifies petitions for capital improvements, changes in services or facilities, hardship, substantial rehabilitation and voluntary agreements as routes to a larger increase, each with its own requirements. If an owner tells you a unit's rent rests on one of those, ask to see the filing and the decision.
 
-Tenants can also ask for the paper. Once a year, a tenant may request the amount and basis of each rent increase for the prior three years, per the same [Tenant Bill of Rights](https://ota.dc.gov/sites/default/files/2026-09/2026.09.25_TBR_Revision_Final%5B1%5D.pdf). If your notices and calculations aren't in the file, a buyer assumes they aren't anywhere.
+Tenants can also ask for the paper. Once per calendar year, a tenant may request in writing the amount and basis of each increase from the preceding three years on which the current rent is based, under [DC Code § 42-3502.22](https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.22). The housing provider has 10 business days to respond. If your notices and calculations aren't in the file, a buyer assumes they aren't anywhere.
 
 ### Leases, ledgers and what tenants actually pay
 
@@ -112,9 +114,9 @@ You can read what clients say about working with me in my [Google reviews](https
 
 Check each unit's registration or exemption claim in RentRegistry and ask the owner for the documents supporting any exemption. Units in one building can have different statuses, so a building-level label isn't enough. DHCD can confirm what is on file.
 
-### Does an unregistered DC rental unit automatically become rent-controlled?
+### What happens if a DC rental unit isn't properly registered?
 
-DHCD's registration guidance says an unregistered rental accommodation is legally and automatically rent-stabilized until the owner complies with registration requirements. Confirm how that applies to a specific unit with a DC attorney. Either way, I treat a missing filing as an income risk, not paperwork.
+In a private apartment building covered by the Rental Housing Act, a housing provider that fails to register properly generally can't raise the rent or rely on a rent-stabilization exemption until 90 days after proper registration. A unit that may qualify for an exemption still needs a valid exemption claim where the rules require one. Confirm how that applies to a specific unit with a DC attorney. Either way, I treat a missing filing as an income risk, not paperwork.
 
 ### Can a buyer rely on the seller's current rent roll if the rent history is incomplete?
 
@@ -126,7 +128,7 @@ Possibly, through a process. The Rental Housing Commission identifies petitions 
 
 ### How far back can a DC tenant challenge a rent increase?
 
-Once a year, a tenant can request the amount and basis of each rent increase for the prior three years, per the Tenant Bill of Rights. How far back a formal challenge can reach is a legal question, so confirm it with your attorney and keep complete increase records either way.
+Once per calendar year, a tenant can request in writing the amount and basis of each rent increase from the preceding three years on which the current rent is based, under DC Code § 42-3502.22. The housing provider has 10 business days to respond. How far back a formal challenge can reach is a legal question, so confirm it with your attorney and keep complete increase records either way.
 
 ## Get the records in order before someone else reads them
 
