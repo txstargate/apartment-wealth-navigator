@@ -142,7 +142,7 @@ If you own a building in Northern Virginia and want your numbers read before a l
 
 **About Shafiq Hirani**
 
-Shafiq Hirani, MBA, CCIM, is an Associate Broker with RE/MAX Distinctive Commercial who represents owners and buyers of 4 to 50 unit apartment buildings in Washington DC, Virginia, and Maryland. He helps owners raise net operating income, cut wasted expenses, and position a building for a stronger refinance or sale, and he helps buyers test an offering before they commit. With more than 35 years in real estate and experience owning over $220 million in commercial property, he reads the numbers before recommending a rent strategy, an expense review, a refinance, a purchase, or a sale.
+Shafiq Hirani, MBA, CCIM, is an Associate Broker with RE/MAX Distinctive Commercial who represents owners and buyers of 4 to 50 unit apartment buildings in Washington DC, Virginia, and Maryland. He helps owners raise net operating income, cut wasted expenses, and position a building for a stronger refinance or sale, and he helps buyers test an offering before they commit. He has worked in real estate full time since 1997 and part time since 1973, with experience owning over $220 million in commercial property. He reads the numbers before recommending a rent strategy, an expense review, a refinance, a purchase, or a sale.
 
 RE/MAX Distinctive Commercial · (202) 290-1055
 
