@@ -28,8 +28,8 @@ To sell an apartment building in Washington, start with verified documents: a re
 
 ## Key takeaways
 
-- In my closed-sale data from CoStar and Bright MLS, 186 DC buildings of 1 to 20 units sold in the 12 months to November 5, 2026, against 258 the year before. That is down 27.9%.
-- CoStar puts the market cap rate for DC buildings of 0 to 20 units at 7.3% as of November 10, 2026, up from 7.2%.
+- In my closed-sale data from CoStar and Bright MLS, 163 DC buildings of 3 to 20 units sold in the 12 months to November 5, 2026, against 215 the year before. That is down 24%.
+- CoStar puts the market cap rate for DC buildings of 3 to 20 units at 7.3% as of November 16, 2026, up from 7.1%.
 - Unit count alone does not set your TOPA category. Ownership structure matters for two to four units, and exemptions apply at five or more.
 - The rent roll, the leases, the security-deposit ledger and the bank deposits must agree with each other before you market the building.
 - No single TOPA timeline fits every building. Planning the sequence before you market the building is good practice, not a statutory deadline.
@@ -91,24 +91,24 @@ A building's size or current rent does not, by itself, establish an exemption. T
 
 ## What is a small DC apartment building worth to buyers in 2026?
 
-In my closed-sale data, the median sale price for DC buildings of 1 to 20 units was $206,250 per unit over the 12 months to November 5, 2026. That is a market reference, not a value for your building. Your building prices off the NOI you can document, which is why a broker opinion of value starts with your own files.
+In my closed-sale data, the median sale price for DC buildings of 3 to 20 units was $197,500 per unit over the 12 months to November 5, 2026. Buildings of 3 to 4 units sold at a median $219,000 per unit and buildings of 5 to 20 units at $135,000, so the blended figure fits neither class. That is a market reference, not a value for your building. Your building prices off the NOI you can document, which is why a broker opinion of value starts with your own files.
 
 | Measure | Latest figure | Source |
 | --- | --- | --- |
-| Vacancy | 9.4% | CoStar |
-| Average asking rent | $1,807 per unit per month (down 0.8% from $1,821 in September) | CoStar |
-| Market cap rate | 7.3% (up from 7.2%) | CoStar |
-| Market sale price | $201,000 per unit (down from $209,000) | CoStar |
-| Twelve-month absorption | Minus 34 units, with 172 units under construction | CoStar |
-| Buildings sold | 186 (258 the year before) | My closed-sale data |
-| Dollar volume | $212.8 million (from $304.6 million, about 30% lower) | My closed-sale data |
-| Median sale price | $206,250 per unit | My closed-sale data |
+| Vacancy | 9.4% (up from 9.0%) | CoStar, 3 to 20 units |
+| Average asking rent | $1,807 per unit per month (up from $1,803) | CoStar, 3 to 20 units |
+| Market cap rate | 7.3% (up from 7.1%) | CoStar, 3 to 20 units |
+| Market sale price | $201,000 per unit (from $200,000) | CoStar, 3 to 20 units |
+| Twelve-month absorption | Minus 28 units (from minus 238), with 172 units under construction | CoStar, 3 to 20 units |
+| Buildings sold | 163 (215 the year before) | My closed-sale data, 3 to 20 units |
+| Dollar volume | $195.7 million (from $272.2 million, about 28% lower) | My closed-sale data, 3 to 20 units |
+| Median sale price | $197,500 per unit (3 to 4 units $219,000, 5 to 20 units $135,000) | My closed-sale data |
 
-These figures do not match the 4 to 50 unit range this article addresses. My closed-sale data uses CoStar and Bright MLS records for buildings of 1 to 20 units over the trailing 12 months, excludes Crexi deed-only sales, and includes 1 to 3 unit properties. CoStar's search cut is 0 to 20 units. Buildings of 21 to 50 units are not in the figures, so they need their own comparable review.
+These figures do not match the 4 to 50 unit range this article addresses. My closed-sale data uses CoStar and Bright MLS records for buildings of 3 to 20 units, one sale per building, over the trailing 12 months, and excludes Crexi deed-only sales and two closings that would distort per-unit prices (a condo-style closing and a building under conversion). Bright MLS covers 3 to 4 unit buildings only, so the 5 to 20 unit figures rest on CoStar sales alone and are thin. Buildings of 21 to 50 units are not in the figures, so they need their own comparable review.
 
 ### Should you wait for the market to recover?
 
-Do not build your plan on a recovery. The indicators point in different directions. Transaction activity and CoStar's modeled price weakened, while the simple median rose. Buildings sold fell 27.9%, dollar volume fell 30.1%, and CoStar's market price per unit fell from $209,000 to $201,000. The median sale price per unit rose 3.1%. No data here supports a forecast that values will bounce.
+Do not build your plan on a recovery. The indicators point in different directions. Transaction activity weakened, CoStar's modeled price held flat, and the simple median rose. Buildings sold fell 24%, dollar volume fell 28%, and CoStar's market price per unit moved from $200,000 to $201,000. The median sale price per unit rose 2.6%, but that blend hides two markets: sales of 3 to 4 unit buildings fell 8% while sales of 5 to 20 unit buildings fell 48%. No data here supports a forecast that values will bounce.
 
 Treat timing as an option, not as the core assumption. The better lever is your NOI, and the best time to improve it is before you sell or refinance. If several leases expire soon, underwrite them as the buyer will: what is the renewal status, what is the likely rent, and what does a turnover cost in vacancy and concessions? Show that analysis before the buyer builds a worse one.
 
@@ -169,4 +169,4 @@ RE/MAX Distinctive Commercial · (202) 290-1055
 
 Equal Housing Opportunity. Shafiq Hirani is licensed in Washington DC, Virginia and Maryland. He is a real estate broker, not a tax advisor, attorney or securities representative. This article is general information, not legal, tax or financial advice. Have TOPA counsel, your tax advisor and your lender review your plan before you act.
 
-**Sources:** CoStar November 2026 DC Multifamily Search Analytics, 0 to 20 units, report date 2026-11-10. My closed-sale data (CoStar and Bright MLS, buildings of 1 to 20 units, 12 months to 2026-11-05). [DC DHCD, Conversion and Sales](https://dhcd.dc.gov/service/conversion-and-sales). [DCMR, Housing Accommodation With Five or More Units](https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=14-4715). D.C. Code §§ 42-3404.02b, 42-3404.03a, 42-3404.09, 42-3404.10, 42-3404.11, 42-3404.31, 42-3404.32, 42-3404.33 and 42-3502.05. [D.C. Law 24-24](https://code.dccouncil.gov/us/dc/council/laws/24-24). [14 DCMR Chapter 24, District Opportunity to Purchase](https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=14-2401). [DHCD rent-control guidance](https://dhcd.dc.gov/rentcontrol). [IRS Instructions for Form 8824](https://www.irs.gov/instructions/i8824). Market data © CoStar, used with permission.
+**Sources:** CoStar November 2026 DC Multifamily Search Analytics, 3 to 20 units, report date 2026-11-16. My closed-sale data (CoStar and Bright MLS, buildings of 3 to 20 units, one sale per building, 12 months to 2026-11-05). [DC DHCD, Conversion and Sales](https://dhcd.dc.gov/service/conversion-and-sales). [DCMR, Housing Accommodation With Five or More Units](https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=14-4715). D.C. Code §§ 42-3404.02b, 42-3404.03a, 42-3404.09, 42-3404.10, 42-3404.11, 42-3404.31, 42-3404.32, 42-3404.33 and 42-3502.05. [D.C. Law 24-24](https://code.dccouncil.gov/us/dc/council/laws/24-24). [14 DCMR Chapter 24, District Opportunity to Purchase](https://dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=14-2401). [DHCD rent-control guidance](https://dhcd.dc.gov/rentcontrol). [IRS Instructions for Form 8824](https://www.irs.gov/instructions/i8824). Market data © CoStar, used with permission.
