@@ -4,7 +4,7 @@ seoTitle: "Montgomery County Apartment Expenses and NOI"
 description: "Review Montgomery County apartment building expenses against the trailing 12 months to find NOI gains in utilities, contracts, and insurance."
 pillar: noi
 publishDate: 2026-12-02
-draft: true
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/county-apartment-building-expenses.jpg
 coverAlt: "The brick exterior of a three-story garden-style apartment building in suburban Maryland, with a central entrance, a row of windows on each floor, and a lawn and shrubs in front."
