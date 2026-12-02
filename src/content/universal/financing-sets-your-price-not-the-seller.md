@@ -3,8 +3,8 @@ title: "Financing Sets Your Price, Not the Seller"
 description: "Your lender, not the seller, decides what you can pay for an apartment building. Run the lender's math before you offer and set your walkaway price."
 pillar: buy
 youtubeId: "EjX07f78gjI"
-publishDate: 2026-11-18
-draft: true
+publishDate: 2026-12-01
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/financing-sets-your-price-not-the-seller.jpg
 coverAlt: "A two-storey garden-style red brick apartment building with a landscaped courtyard and a covered walkway in warm evening sun."
