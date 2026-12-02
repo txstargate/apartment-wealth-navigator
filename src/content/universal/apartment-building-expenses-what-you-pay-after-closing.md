@@ -4,6 +4,8 @@ seoTitle: "Apartment Building Expenses: What You Pay After Closing"
 description: "A seller's expenses reset to yours at closing. Rebuild five expense lines before your deposit goes hard, or pay for the gap every year you own."
 pillar: buy
 youtubeId: "TboRl84n8t0"
+coverImage: ../../assets/covers/apartment-building-expenses-what-you-pay-after-closing.jpg
+coverAlt: "A three-story red brick apartment building with bay windows, a black front door, a gray utility meter box and a boiler vent at street level."
 publishDate: 2026-12-10
 draft: true
 inlineCtas: true
@@ -117,7 +119,7 @@ Before your earnest money goes hard. The deposit you put up when you sign the co
 
 ## Next step
 
-If you have a 4 to 50 unit building in front of you, go to [Buyer Navigator](https://apartmentwealthnavigator.com/buyernavigator/). Download the free Deal Stress Test, which walks you through every adjustment in this series line by line. Then book a free buyer consultation there and bring the offering memorandum. We will stress test it together before you commit.
+If you have a 5 to 50 unit building in front of you, go to [Buyer Navigator](https://apartmentwealthnavigator.com/buyernavigator/). Download the free Deal Stress Test, which walks you through every adjustment in this series line by line. Then book a free buyer consultation there and bring the offering memorandum. We will stress test it together before you commit.
 
 **About Shafiq Hirani**
 
