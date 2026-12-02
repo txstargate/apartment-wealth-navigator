@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { test, expect } from 'vitest'
 import {
-  WATCH_PILOT_SLUGS,
+  WATCH_SLUGS,
   watchPath,
   watchUrl,
   watchEmbedUrl,
@@ -15,10 +15,10 @@ import {
 // player only after a click, so the page HTML holds no player for Google to
 // see. A watch page puts a real iframe in the first HTML response.
 
-test('the pilot covers three to five videos and lists each slug once', () => {
-  expect(WATCH_PILOT_SLUGS.length).toBeGreaterThanOrEqual(3)
-  expect(WATCH_PILOT_SLUGS.length).toBeLessThanOrEqual(5)
-  expect(new Set(WATCH_PILOT_SLUGS).size).toBe(WATCH_PILOT_SLUGS.length)
+test('the watch list has no duplicates and stays within the batch plan', () => {
+  expect(WATCH_SLUGS.length).toBeGreaterThanOrEqual(4)
+  expect(WATCH_SLUGS.length).toBeLessThanOrEqual(28)
+  expect(new Set(WATCH_SLUGS).size).toBe(WATCH_SLUGS.length)
 })
 
 test('watch pages live under /watch/, never /video/ where the hero loops sit', () => {
@@ -52,7 +52,7 @@ test('the video schema carries the fields Google needs and points at the watch p
 })
 
 test('every pilot slug is a published article that has a YouTube id', () => {
-  for (const slug of WATCH_PILOT_SLUGS) {
+  for (const slug of WATCH_SLUGS) {
     const found = ['universal', 'dc']
       .map((d) => {
         try {
@@ -87,7 +87,7 @@ test('the watch title adds "Video:" only when it fits in 60 characters', () => {
   expect(watchTitle('Fixed vs. Floating Apartment Loans')).toBe('Video: Fixed vs. Floating Apartment Loans')
   const long = 'x'.repeat(58)
   expect(watchTitle(long)).toBe(long)
-  expect(hasWatchPage(WATCH_PILOT_SLUGS[0])).toBe(true)
+  expect(hasWatchPage(WATCH_SLUGS[0])).toBe(true)
   expect(hasWatchPage('not-a-pilot')).toBe(false)
 })
 

@@ -6,7 +6,7 @@ import JsonLd from '../../components/JsonLd.astro'
 import GeoCTA from '../../components/GeoCTA.astro'
 import { filterPublished } from '../../lib/content'
 import { youtubeThumbnailUrl } from '../../lib/youtube'
-import { WATCH_PILOT_SLUGS, watchUrl, watchEmbedUrl, watchTitle, buildWatchVideoSchema } from '../../lib/watch'
+import { WATCH_SLUGS, watchUrl, watchEmbedUrl, watchTitle, buildWatchVideoSchema } from '../../lib/watch'
 
 // Watch page: the video leads, in a real iframe present in the first HTML
 // response (the article pages use a click-to-play facade that Google cannot
@@ -16,7 +16,7 @@ export async function getStaticPaths() {
     ...filterPublished(await getCollection('universal')),
     ...filterPublished(await getCollection('dc')),
   ]
-  return WATCH_PILOT_SLUGS.map((slug) => {
+  return WATCH_SLUGS.map((slug) => {
     const entry = entries.find((e) => e.id === slug && e.data.youtubeId)
     if (!entry) throw new Error(`Watch pilot slug "${slug}" is not a published article with a youtubeId`)
     return { params: { slug }, props: { entry } }

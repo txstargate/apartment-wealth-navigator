@@ -4,22 +4,33 @@
 // page puts a real iframe in the first response and leads with the video.
 //
 // Lives under /watch/, never /video/, where the self-hosted hero loops sit.
-// To add a video, add its article slug here. Keep the pilot at 3 to 5 until
-// Search Console shows whether Google indexes them.
+// To add a video, add its article slug here. Pilot (4 pages, 2026-11-18) was
+// indexed with its video by 2026-12-02. Rollout runs in batches of 8, one
+// batch per week, so Search Console indexing requests stay within quota.
+// Plan: plans/2026-12-02-watch-pages-rollout.md in the Friday folder.
 
 import { youtubeWatchUrl } from './youtube'
 
 const SITE = 'https://apartmentwealthnavigator.com'
 
-export const WATCH_PILOT_SLUGS: string[] = [
+export const WATCH_SLUGS: string[] = [
   'whats-my-apartment-building-worth',
   'how-to-increase-noi-small-apartment-building',
   'fixed-vs-floating-apartment-loan-structure',
   '5-signals-time-to-sell-apartment-building',
+  // Batch 1 (2026-12-02)
+  'how-to-analyze-apartment-building-offering-memorandum',
+  'vendor-creep-and-slow-turns-apartment-noi',
+  '1031-dst-721-upreit-defer-tax-apartment-sale',
+  'how-to-choose-a-broker-to-sell-apartment-building',
+  'utility-leaks-the-silent-noi-killer',
+  'what-you-keep-after-selling-apartment-building-tax',
+  'sell-refinance-or-hold-apartment-building',
+  'how-to-price-an-apartment-building-3-values',
 ]
 
 export function hasWatchPage(slug: string): boolean {
-  return WATCH_PILOT_SLUGS.includes(slug)
+  return WATCH_SLUGS.includes(slug)
 }
 
 export function watchPath(slug: string): string {
