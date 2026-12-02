@@ -4,6 +4,8 @@ seoTitle: "DC Apartment Building Values: Two Markets, Not One"
 description: "DC's median price per unit rose 2.6% to $197,500, but that blend hides two markets. See what 3 to 4 and 5 to 20 unit buildings each sell for."
 pillar: valuation
 youtubeId: "QhMSco3wx4w"
+coverImage: ../../assets/covers/dc-apartment-buildings-two-markets-not-one-nov-2026.jpg
+coverAlt: "A narrow three-story red brick rowhouse conversion beside a larger five-story brick apartment building on a quiet Washington DC street."
 publishDate: 2026-12-09
 draft: true
 inlineCtas: true
