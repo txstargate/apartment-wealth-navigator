@@ -13,13 +13,13 @@ faq:
   - question: "What is TOPA in DC?"
     answer: "TOPA is the Tenant Opportunity to Purchase Act. When a covered DC building is offered for sale, tenants can form a tenant association, match a buyer's offer, or assign their rights to a developer. Assigned rights can turn a simple purchase into a negotiation with a third party you have never met. I am not an attorney, so have a DC real estate attorney review your deal."
   - question: "How long can TOPA delay a DC apartment purchase?"
-    answer: "For a covered building of five or more units, the full process can run for months. A newly formed tenant organization generally has 45 days to submit its registration materials and an existing qualifying organization generally has 30. If the organization registers on time, the owner must allow at least 120 days to negotiate a contract, and at least 120 more days to settle if the tenants contract to purchase. These periods do not all arise if the tenants decline or fail to act."
+    answer: "For a covered building of five or more units, the full process can run for months. A newly formed tenant organization generally has 45 days to submit its registration materials and an existing qualifying organization generally has 30. The clock runs from the later receipt of a valid offer by the tenants or the Mayor. If the organization registers on time, the owner must allow at least 120 days to negotiate a contract, and at least 120 more days to settle if the tenants contract to purchase. These periods do not all arise if the tenants decline or fail to act."
   - question: "How does DC rent stabilization affect what I can underwrite?"
     answer: "Rent stabilization limits how fast rents in regulated units can rise, so a plan built on market rents may not be legal. Every rental unit must be registered as regulated or exempt, and DHCD treats an unregistered unit as regulated. Underwrite rents at what the law allows and ask for each unit's rent history."
   - question: "Do Virginia and Maryland have the same rules?"
-    answer: "No. TOPA and DC rent stabilization are District rules. Virginia, Montgomery County and Prince George's County each have their own rules, and they change. Have an attorney licensed where the property sits confirm the current version before you underwrite."
+    answer: "No. TOPA and DC rent stabilization are District rules. Virginia does not generally authorize local rent control for private market-rate housing, while Montgomery County and Prince George's County each have their own rent stabilization rules and exemptions. These rules change. Have an attorney licensed where the property sits confirm the current version before you underwrite."
   - question: "Should I walk away from a DC deal when a TOPA notice arrives?"
-    answer: "Not by default. Talk to the tenants early, in person, bring facts and listen for what they need. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed, the tenants waived their remaining TOPA timelines, and the buyer kept her rate lock, with an attorney advising throughout."
+    answer: "Not by default. Have your DC attorney guide any contact with tenants, because the law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them decide for themselves. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed, the tenants waived their remaining TOPA timelines, and the buyer kept her rate lock, with an attorney advising throughout."
 ---
 
 # TOPA and Rent Control: DC's Rules That Change Your Deal
@@ -33,7 +33,7 @@ They change your timeline and your income. TOPA can give tenants months of right
 - TOPA gives tenants rights when a covered DC building is offered for sale. They can form an association, match a buyer's offer, or assign their rights to a developer.
 - For a covered building of five or more units, the full timeline can run for months, so your rate lock, contingency dates and closing date all have to survive it.
 - Rent stabilization limits annual increases in regulated units. If the deal only works at market rents, it does not work.
-- Tenants who raise maintenance fears are telling you where the building's problems are. Meeting them early can turn a legal step into a signed waiver.
+- Have your DC attorney guide any contact with tenants about TOPA. The law requires disclosures about your interest in the deal and the tenants' right to independent help.
 - I am a broker, not an attorney. A real estate attorney licensed where the building sits should review every deal.
 
 ## Why did a 75-day rate lock make Rebecca ask whether to walk?
@@ -48,13 +48,13 @@ TOPA gives tenants options when their building is offered for sale. They can for
 
 ### How long can the TOPA process run?
 
-For a covered building of five or more units, a newly formed tenant organization generally has 45 days to submit its registration materials, and an existing qualifying organization generally has 30 days. If the organization registers on time, the owner must allow at least 120 days to negotiate a contract. If the tenants contract to purchase, the owner generally must allow at least 120 days after contracting for settlement, subject to extensions. These periods do not all arise if the tenants decline or fail to exercise their rights, so they are not a guaranteed total.
+For a covered building of five or more units, a newly formed tenant organization generally has 45 days to submit its registration materials, and an existing qualifying organization generally has 30 days. The clock runs from the later receipt of a valid offer by the tenants or the Mayor. If the organization registers on time, the owner must allow at least 120 days to negotiate a contract. If the tenants contract to purchase, the owner generally must allow at least 120 days after contracting for settlement, subject to extensions. A registered organization may also have a separate right of first refusal on a valid third-party contract, and assignment of tenant rights is subject to cooling-off rules. These periods do not all arise if the tenants decline or fail to exercise their rights, so they are not a guaranteed total.
 
 Your rate lock can expire, extension fees pile up, and the closing date drifts. I cover the seller's side of the same process in [selling an apartment building in Washington, DC](https://apartmentwealthnavigator.com/insights/dc-sell-apartment-building-washington/).
 
 ### Does TOPA apply to a four-unit building?
 
-It can. Except for two-unit single-family accommodations, the two-to-four-unit provisions apply when a business corporation, as defined in the D.C. Code, owns a majority interest. A two-to-four-unit building not majority-owned by such a corporation is exempt from the tenant purchase provisions under D.C. Code § 42-3404.10(b), although tenants keep the notice rights in § 42-3404.09(b). Have TOPA counsel confirm the ownership classification and required notices before you commit to a closing date.
+It can. Except for two-unit single-family accommodations, the two-to-four-unit provisions apply when a business corporation, as defined in the D.C. Code, owns a majority interest. A two-to-four-unit building not majority-owned by such a corporation is exempt from the tenant purchase provisions under D.C. Code § 42-3404.10(b), although tenants keep the notice rights in § 42-3404.09(b). Five units alone do not establish coverage either. Some transfers are excluded, including sales of qualifying new multifamily buildings completed within 15 years before the sale, as shown by a permanent certificate of occupancy (D.C. Code § 42-3404.02b). Have TOPA counsel confirm the ownership classification, any exclusion and the required notices before you commit to a closing date.
 
 ### What about the District's own right to buy?
 
@@ -68,14 +68,14 @@ Every rental unit must be registered as either regulated or exempt, and DHCD tre
 
 ## Do the rules differ across the DMV?
 
-Yes. TOPA and DC rent stabilization are District rules. Virginia, Montgomery County and Prince George's County each follow their own rules, and these rules have changed in recent years. Have an attorney licensed where the property sits confirm the current version before you underwrite. If you are buying outside DC, do not carry DC assumptions across the line.
+Yes. TOPA and DC rent stabilization are District rules. Virginia does not generally authorize local rent control for private market-rate housing. Montgomery County and Prince George's County each have their own rent stabilization rules and exemptions, and these rules have changed in recent years. Have an attorney licensed where the property sits confirm the current version before you underwrite. If you are buying outside DC, do not carry DC assumptions across the line.
 
 ## What are the five moves before you sign?
 
-1. **Confirm the status.** Before you offer, confirm whether TOPA applies and which timeline the building's size triggers. Confirm the rent stabilization status, and ask for any exemption paperwork filed with the city.
+1. **Confirm TOPA, DOPA and each unit's record.** Before you offer, confirm whether TOPA applies. Size alone does not decide it, because ownership matters for two-to-four-unit buildings and some transfers are excluded. Ask for the seller's Offer of Sale or exemption paperwork, proof of delivery, and the status of both TOPA and DOPA before you set financing and closing deadlines. For each unit, ask for its registration, exemption basis, lawful rent and rent-increase history.
 2. **Line the timeline up against your financing.** Your rate lock, contingency dates and closing date all have to survive the TOPA timeline. If they cannot, negotiate that before you sign. Build extra time into your rate lock if you can, and price what an extension would cost. Then you decide with numbers instead of panic. [Financing sets your price](https://apartmentwealthnavigator.com/insights/financing-sets-your-price-not-the-seller/) shows how the lender's math sets your walkaway number.
-3. **Underwrite legal rents, not market rents.** If the deal only works at market rents, it does not work. Ask for each unit's rent history, not just the current rent. If past increases were not handled properly, the rents you are buying may not be the legal rents.
-4. **Meet the tenants early, in person.** Bring facts and listen for what they need. TOPA is a compliance step, and it is also where you learn what will make the building run well after you buy it. When tenants worry about maintenance, they are telling you where the building's problems are.
+3. **Underwrite legal rents, not market rents.** If the deal only works at market rents, it does not work. Ask for each unit's rent history, not just the current rent. If past increases were not handled properly, the rents you are buying may not be the legal rents. Check whether any ownership-based exemption will survive the sale. A sale or a lease expiration alone does not give a buyer grounds to evict, and a qualifying vacancy has its own rules for increases. That matters if your value-add plan assumes quick turnover or a reset to market rent.
+4. **Have your DC attorney guide any contact with tenants about TOPA.** The law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them make their own decision.
 5. **Keep an attorney advising you.** Put in writing only the commitments you can keep, and have the attorney review every waiver and agreement.
 
 Do not avoid DC. Price DC correctly.
@@ -86,13 +86,13 @@ You can run this in under 10 minutes.
 
 1. Search the memorandum for TOPA and for any tenant notice. Note what it says and what it leaves out. A 10-unit building is above the five-unit line, so plan for the longer timeline until your attorney tells you otherwise.
 2. Find the rent growth in the pro forma. If it assumes market rents, rerun it on the rents in the rent roll.
-3. Write two questions for the seller's agent. Has the TOPA process started, and where is it on the timeline? What is the rent stabilization status, and is there exemption paperwork?
+3. Write two questions for the seller's agent. Has the Offer of Sale or exemption paperwork been delivered, and where are TOPA and DOPA on the timeline? What are each unit's registration, exemption basis and lawful rent?
 
 This covers Steps 1 and 2 on the free Deal Stress Test checklist. Step 1 has the Legal notices item. Step 2 has you note units under rent control limits.
 
 ## How did Rebecca keep her rate lock?
 
-We did not send a cold legal notice. We met the tenant association president in the building's courtyard, with pizza and copies of the structural reports. Our attorney advised us in the background.
+Our attorney advised us throughout. With that guidance, we met the tenant association president in the building's courtyard, with pizza and copies of the structural reports.
 
 The tenants did not want to buy the building. They were afraid a new landlord would ignore the old boiler and push them out through neglect. So we wrote their concerns into a covenant recorded with the deed: keep the building stabilized, keep rent increases predictable for three years, and replace the boiler on taking title. In exchange, the tenants signed a waiver of their remaining TOPA timelines.
 
@@ -106,7 +106,7 @@ TOPA is the Tenant Opportunity to Purchase Act. When a covered DC building is of
 
 ### How long can TOPA delay a DC apartment purchase?
 
-For a covered building of five or more units, the full process can run for months. A newly formed tenant organization generally has 45 days to submit its registration materials and an existing qualifying organization generally has 30. If the organization registers on time, the owner must allow at least 120 days to negotiate a contract, and at least 120 more days to settle if the tenants contract to purchase. These periods do not all arise if the tenants decline or fail to act.
+For a covered building of five or more units, the full process can run for months. A newly formed tenant organization generally has 45 days to submit its registration materials and an existing qualifying organization generally has 30. The clock runs from the later receipt of a valid offer by the tenants or the Mayor. If the organization registers on time, the owner must allow at least 120 days to negotiate a contract, and at least 120 more days to settle if the tenants contract to purchase. These periods do not all arise if the tenants decline or fail to act.
 
 ### How does DC rent stabilization affect what I can underwrite?
 
@@ -114,11 +114,11 @@ Rent stabilization limits how fast rents in regulated units can rise, so a plan 
 
 ### Do Virginia and Maryland have the same rules?
 
-No. TOPA and DC rent stabilization are District rules. Virginia, Montgomery County and Prince George's County each have their own rules, and they change. Have an attorney licensed where the property sits confirm the current version before you underwrite.
+No. TOPA and DC rent stabilization are District rules. Virginia does not generally authorize local rent control for private market-rate housing, while Montgomery County and Prince George's County each have their own rent stabilization rules and exemptions. These rules change. Have an attorney licensed where the property sits confirm the current version before you underwrite.
 
 ### Should I walk away from a DC deal when a TOPA notice arrives?
 
-Not by default. Talk to the tenants early, in person, bring facts and listen for what they need. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed, the tenants waived their remaining TOPA timelines, and the buyer kept her rate lock, with an attorney advising throughout.
+Not by default. Have your DC attorney guide any contact with tenants, because the law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them decide for themselves. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed, the tenants waived their remaining TOPA timelines, and the buyer kept her rate lock, with an attorney advising throughout.
 
 ## Next step
 
@@ -132,4 +132,4 @@ RE/MAX Distinctive Commercial · (202) 290-1055
 
 Equal Housing Opportunity. Shafiq Hirani is licensed in Washington DC, Virginia and Maryland; CCIM, MBA, Professional Engineer. He is a real estate broker, not an attorney. This article is general information, not legal, tax or financial advice. These rules change, so verify the current version before you underwrite. Have an attorney licensed where the property is located review your deal.
 
-**Sources:** [DHCD, Conversion and Sales](https://dhcd.dc.gov/service/conversion-and-sales). [DHCD rent control](https://dhcd.dc.gov/rentcontrol). [OTA, 2026 caps on rent control increases](https://ota.dc.gov/). D.C. Code §§ 42-3404.09, 42-3404.10, 42-3404.31, 42-3404.32 and 42-3502.05.
+**Sources:** [DHCD, Conversion and Sales](https://dhcd.dc.gov/service/conversion-and-sales). [DHCD rent control](https://dhcd.dc.gov/rentcontrol). [OTA, 2026 caps on rent control increases](https://ota.dc.gov/). D.C. Code §§ 42-3404.02b, 42-3404.03, 42-3404.03b, 42-3404.04, 42-3404.05a, 42-3404.07, 42-3404.08, 42-3404.09, 42-3404.10, 42-3404.11, 42-3404.31, 42-3404.32, 42-3502.05, 42-3502.13 and 42-3505.01.
