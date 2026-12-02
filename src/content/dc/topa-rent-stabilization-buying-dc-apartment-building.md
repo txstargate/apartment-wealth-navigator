@@ -7,6 +7,8 @@ youtubeId: "RRF4pgpRUPc"
 publishDate: 2026-12-08
 draft: true
 inlineCtas: true
+coverImage: ../../assets/covers/topa-rent-stabilization-buying-dc-apartment-building.jpg
+coverAlt: "A four-story red brick apartment building with bay windows and a black iron courtyard gate on a quiet Washington DC street."
 faq:
   - question: "What is TOPA in DC?"
     answer: "TOPA is the Tenant Opportunity to Purchase Act. When a covered DC building is offered for sale, tenants can form a tenant association, match a buyer's offer, or assign their rights to a developer. Assigned rights can turn a simple purchase into a negotiation with a third party you have never met. I am not an attorney, so have a DC real estate attorney review your deal."
