@@ -79,7 +79,7 @@ Two caveats. Some expenses move with income. A management fee based on collected
 
 ### Is a two-point vacancy stress realistic right now?
 
-Yes, and for small DC buildings it is light. CoStar puts vacancy for DC buildings of 0 to 20 units at 9.4% as of November 10, against 9.1% for the 4-plus unit market. So a lender assuming 7% for a small DC building sits below the vacancy those buildings are reporting. A memorandum that assumes 5% sits well below it. My [November 2026 DC market report](https://apartmentwealthnavigator.com/market-report/2026-11-dc/) has the full small-building read, including the 7.3% market cap rate.
+Yes, and for small DC buildings it is light. CoStar puts vacancy for DC buildings of 3 to 20 units at 9.4% as of November 16, up from 9.0% in the prior period. So a lender assuming 7% for a small DC building sits below the vacancy those buildings are reporting. A memorandum that assumes 5% sits well below it. My [November 2026 DC market report](https://apartmentwealthnavigator.com/market-report/2026-11-dc/) has the full small-building read, including the 7.3% market cap rate.
 
 Regional figures run lower. Northmarq's third-quarter 2026 report puts Washington-area vacancy at 5.7%, and the District and Suburban Maryland at 6.5%. Northmarq covers the whole region and tracks larger trades. For a 5 to 50 unit DC building, the CoStar small-building figure is the closer read. Neither one proves any single building's vacancy. For the valuation side of the same question, see [what a DC apartment building is worth in 2026](https://apartmentwealthnavigator.com/insights/dc-apartment-building-worth-2026/).
 
@@ -139,4 +139,4 @@ RE/MAX Distinctive Commercial · (202) 290-1055
 
 Equal Housing Opportunity. Shafiq Hirani is licensed in Washington DC, Virginia and Maryland. He is a real estate broker, not a tax advisor, attorney or securities representative. This article is general information, not legal, tax or financial advice. Have an attorney and other licensed professionals where the property is located review your decision before you act.
 
-**Sources:** CoStar November 2026 DC Multifamily Search Analytics, 0 to 20 units and 4 or more units, report date 2026-11-10. [Northmarq, Washington DC Multifamily Market Insights, Q3 2026](https://www.northmarq.com/sites/default/files/docs/NMMarketInsights-Q32026-Washington-DC.pdf). Market data © CoStar, used with permission.
+**Sources:** CoStar November 2026 DC Multifamily Search Analytics, 3 to 20 units, report date 2026-11-16. [Northmarq, Washington DC Multifamily Market Insights, Q3 2026](https://www.northmarq.com/sites/default/files/docs/NMMarketInsights-Q32026-Washington-DC.pdf). Market data © CoStar, used with permission.
