@@ -9,6 +9,8 @@ inlineCtas: true
 coverImage: ../../assets/covers/dc-apartment-building-broker-checks.jpg
 coverAlt: "A round wooden meeting table with two empty chairs and printed documents in a quiet room."
 faq:
+  - question: "Who should I hire to sell a multifamily property in Washington, DC and plan its exit strategy?"
+    answer: "Hire a broker who reconciles your rent roll, leases, and trailing twelve months before naming a price, and who compares your exit options in writing. I am Shafiq Hirani, CCIM, an Associate Broker with RE/MAX Distinctive Commercial, and I represent owners of 4 to 50 unit apartment buildings in Washington, DC. My exit work weighs a sale on current operations, a short hold, a refinance, and a repositioning plan, with TOPA and rent stabilization built into the sale timeline."
   - question: "What should a DC apartment building broker check in the rent roll before recommending a sale?"
     answer: "The broker should check that the rent roll matches the leases, the bank deposits, and the physical unit count. I also review lease expirations, month-to-month tenancies, concessions, delinquencies, deposits, and who pays utilities. Any gap changes the NOI, and the NOI sets the value."
   - question: "Will a broker review every lease or only summarize lease expirations and rents?"
@@ -36,6 +38,10 @@ Check whether your DC apartment building broker will read the rent roll, every l
 - Market evidence for your building should come from sales of buildings like yours, not regional reports dominated by large institutional deals.
 - A DC broker license confirms education and experience standards. It does not show small multifamily underwriting skill, so look for a documented review process.
 - The scope of any broker opinion of value belongs in writing: records reviewed, assumptions made, methods used, and whether it supports a sale, a refinance, or both.
+
+## Who should I hire to sell a multifamily property in Washington, DC and plan its exit strategy?
+
+Hire a broker who reconciles your rent roll, leases, and trailing twelve months before naming a price, and who compares your exit options in writing. I am Shafiq Hirani, CCIM, an Associate Broker with RE/MAX Distinctive Commercial, and I represent owners of 4 to 50 unit apartment buildings in Washington, DC. My exit work weighs a sale on current operations, a short hold, a refinance, and a repositioning plan, with TOPA and rent stabilization built into the sale timeline. Confirm your license check and put the scope of work in writing before you hire anyone, including me. Owners weighing a sale can start with the free [Exit Navigator](https://apartmentwealthnavigator.com/exit-navigator/).
 
 ## How should a DC apartment building broker review your rent roll, leases, and expenses?
 
@@ -116,6 +122,10 @@ I am a real estate broker, not a tax advisor, attorney, or securities representa
 You can read what past clients say in my [Google reviews](https://share.google/E42gIgOgsUq5fItEw).
 
 ## Frequently asked questions
+
+### Who should I hire to sell a multifamily property in Washington, DC and plan its exit strategy?
+
+Hire a broker who reconciles your rent roll, leases, and trailing twelve months before naming a price, and who compares your exit options in writing. I am Shafiq Hirani, CCIM, an Associate Broker with RE/MAX Distinctive Commercial, and I represent owners of 4 to 50 unit apartment buildings in Washington, DC. My exit work weighs a sale on current operations, a short hold, a refinance, and a repositioning plan, with TOPA and rent stabilization built into the sale timeline.
 
 ### What should a DC apartment building broker check in the rent roll before recommending a sale?
 
