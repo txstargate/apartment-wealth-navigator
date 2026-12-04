@@ -9,7 +9,7 @@ test('homepage renders the hero photograph through astro:assets with responsive 
   const index = readFileSync('src/pages/index.astro', 'utf8')
   expect(index).toMatch(/import \{ Image(, getImage)? \} from 'astro:assets'/)
   expect(index).toContain("import heroImage from '../assets/hero-dc-rowhouses.jpg'")
-  expect(index).toMatch(/<Image[\s\S]*class="hero__image"[\s\S]*src=\{heroImage\}[\s\S]*widths=\{\[640, 1024, 1600, 1920\]\}/)
+  expect(index).toMatch(/<Image[\s\S]*class="hero__image"[\s\S]*src=\{heroImage\}[\s\S]*widths=\{\[640, 1024, 1366, 1600, 1920\]\}/)
   expect(index).toContain('loading="eager"')
   expect(existsSync('src/assets/hero-dc-rowhouses.jpg')).toBe(true)
 })
@@ -77,7 +77,7 @@ test('homepage hero plays a crossfading playlist of all six loops, hero first, p
   }
   expect(index).toMatch(/<div[\s\S]*class="hero__stage"[\s\S]*data-playlist=\{JSON\.stringify\(heroPlaylist\)\}/)
   expect((index.match(/<video class="hero__video" muted playsinline preload="none"/g) ?? []).length).toBe(2)
-  expect(index).toContain("import { attachLoopVideos } from '../lib/loop-video'")
+  expect(index).toContain("import { afterPageLoad, attachLoopVideos } from '../lib/loop-video'")
   // Only reduced motion hides the stage; phones play the mobile files.
   expect(index).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.hero__stage \{\s*display: none;/)
   expect(index).not.toMatch(/max-width: 640px\)[^}]*\.hero__stage/)
@@ -115,7 +115,7 @@ test('homepage service tiles and the DMV hub tiles carry the header photographs'
   expect(index).toMatch(/serviceTiles\.map\(\(tile\) => \([\s\S]*<a class="service-tile" href=\{tile\.href\}>[\s\S]*<Image[\s\S]*src=\{tile\.image\}/)
   const hub = readFileSync('src/pages/locations/index.astro', 'utf8')
   // Hub rebuilt 2026-09-21: tiles keep the header photographs, link only when published, promise nothing.
-  expect(hub).toMatch(/<Tag class="dmv-tile" href=\{published \? `\/locations\/\$\{id\}` : undefined\}>/)
+  expect(hub).toMatch(/<Tag class="dmv-tile" href=\{published \? `\/locations\/\$\{id\}\/` : undefined\}>/)
   expect(hub).toContain('src={entry.data.headerImage}')
   expect(hub).not.toContain('in progress')
   const service = readFileSync('src/pages/services/[service].astro', 'utf8')
@@ -136,7 +136,7 @@ test('location pages with a finished loop declare it and the file exists', () =>
   }
   const page = readFileSync('src/pages/locations/[slug].astro', 'utf8')
   expect(page).toMatch(/entry\.data\.headerVideo && \([\s\S]*<video[\s\S]*data-src=\{entry\.data\.headerVideo\}/)
-  expect(page).toContain("import { attachLoopVideos } from '../../lib/loop-video'")
+  expect(page).toContain("import { afterPageLoad, attachLoopVideos } from '../../lib/loop-video'")
 })
 
 test('location template renders the header image above the article', () => {

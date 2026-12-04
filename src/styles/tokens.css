@@ -7,6 +7,8 @@
   --color-champagne: #C5A880;
   --color-accent: #C5A880;
   --color-accent-deep: #A98C63;
+  /* Darker bronze for small gold text on white (passes 4.5 to 1). */
+  --color-accent-ink: #7A6240;
   --color-cream: #F1EDE6;
   --color-slate: #334155;
   --color-border: #E2E8F0;
@@ -31,8 +33,8 @@
   --text-4xl: 3.5rem;
 
   /* Font stacks */
-  --font-headline: 'Playfair Display', Georgia, serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-headline: var(--font-playfair);
+  --font-body: var(--font-inter);
 }
 
 * {

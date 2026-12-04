@@ -79,7 +79,7 @@ const focus: Record<string, { when: string; points: string[] }> = {
 			sorted.map((service, i) => (
 				<article class:list={['service-row', { 'service-row--flip': i % 2 === 1 }]}>
 					{service.data.bodyImage && (
-						<a class="service-row__media" href={`/services/${service.id}`} aria-hidden="true" tabindex="-1">
+						<a class="service-row__media" href={`/services/${service.id}/`} aria-hidden="true" tabindex="-1">
 							<Image
 								src={service.data.bodyImage}
 								alt={service.data.bodyAlt ?? ''}
@@ -92,7 +92,7 @@ const focus: Record<string, { when: string; points: string[] }> = {
 					<div class="service-row__body">
 						<p class="service-row__index">0{i + 1}</p>
 						<h2>
-							<a href={`/services/${service.id}`}>{service.data.title}</a>
+							<a href={`/services/${service.id}/`}>{service.data.title}</a>
 						</h2>
 						<p class="service-row__description">{service.data.description}</p>
 						<p class="service-row__when">
@@ -103,7 +103,7 @@ const focus: Record<string, { when: string; points: string[] }> = {
 								<li>{point}</li>
 							))}
 						</ul>
-						<a class="service-row__link" href={`/services/${service.id}`}>
+						<a class="service-row__link" href={`/services/${service.id}/`}>
 							How {service.data.pillar === 'noi' ? 'the review' : service.data.pillar === 'refinance' ? 'positioning' : service.data.pillar === 'buy' ? 'buyer representation' : service.data.pillar === 'value' ? 'valuation' : 'exit planning'} works
 						</a>
 					</div>
@@ -155,7 +155,7 @@ const focus: Record<string, { when: string; points: string[] }> = {
 		</ol>
 		<p class="services-start__free"><strong>The first call is free. Any engagement after it is scoped and quoted in writing before work starts.</strong></p>
 		<p class="services-start__tool">
-			Not sure where to start? Run the <a href="/tools/noi-check">NOI Quick Check</a> first. It takes a
+			Not sure where to start? Run the <a href="/tools/noi-check/">NOI Quick Check</a> first. It takes a
 			few minutes and shows the size of the gap.
 		</p>
 		<GeoCTA />

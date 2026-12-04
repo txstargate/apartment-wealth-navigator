@@ -36,6 +36,34 @@ export function nextIndex(current: number, length: number): number {
 /** Seconds before the end of a clip at which the crossfade starts. */
 export const CROSSFADE_LEAD_SECONDS = 0.8
 
+/** Hold the video download until the page itself has finished loading. */
+export function afterPageLoad(
+  start: () => void,
+  doc: { readyState: string } = document,
+  win: { addEventListener(type: string, listener: () => void, options?: { once: boolean }): void } = window,
+): void {
+  if (doc.readyState === 'complete') start()
+  else win.addEventListener('load', start, { once: true })
+}
+
+type VisibilityObserver = new (callback: (entries: { isIntersecting: boolean }[]) => void) => {
+  observe(element: Element): void
+}
+
+/** Stop a loop nobody can see, so it stops pulling down further clips. */
+export function pauseWhenHidden(
+  element: Element,
+  pause: () => void,
+  play: () => void,
+  Observer: VisibilityObserver | undefined = globalThis.IntersectionObserver as unknown as VisibilityObserver | undefined,
+): void {
+  if (!Observer) return
+  new Observer((entries) => {
+    if (entries[entries.length - 1].isIntersecting) play()
+    else pause()
+  }).observe(element)
+}
+
 function playQuietly(video: HTMLVideoElement): void {
   const attempt = video.play()
   if (attempt && typeof attempt.catch === 'function') {
@@ -72,6 +100,7 @@ export function attachPlaylists(root: ParentNode, isMobile: boolean): number {
     let index = 0
     let active = 0
     let switching = false
+    let visible = true
 
     const load = (layer: HTMLVideoElement, entry: PlaylistEntry) => {
       layer.src = pickSource(entry, isMobile)
@@ -80,7 +109,7 @@ export function attachPlaylists(root: ParentNode, isMobile: boolean): number {
 
     const show = (layer: HTMLVideoElement) => {
       layer.classList.add('is-playing')
-      playQuietly(layer)
+      if (visible) playQuietly(layer)
     }
 
     const onTime = (layer: HTMLVideoElement) => () => {
@@ -111,6 +140,17 @@ export function attachPlaylists(root: ParentNode, isMobile: boolean): number {
     }
     load(layers[0], entries[0])
     show(layers[0])
+    pauseWhenHidden(
+      stage,
+      () => {
+        visible = false
+        layers[active].pause()
+      },
+      () => {
+        visible = true
+        playQuietly(layers[active])
+      },
+    )
   }
   return stages.length
 }

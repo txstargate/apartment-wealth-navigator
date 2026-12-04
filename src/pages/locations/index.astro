@@ -75,7 +75,7 @@ const blocks = [
 						const published = publishedIds.has(id)
 						const Tag = published ? 'a' : 'div'
 						return (
-							<Tag class="dmv-tile" href={published ? `/locations/${id}` : undefined}>
+							<Tag class="dmv-tile" href={published ? `/locations/${id}/` : undefined}>
 								<Image
 									src={entry.data.headerImage}
 									alt={entry.data.headerAlt ?? entry.data.name}
@@ -98,7 +98,7 @@ const blocks = [
 						.filter((id) => publishedIds.has(id))
 						.map((id) => (
 							<p class="dmv-block__cta">
-								<a class="dmv-block__button" href={`/locations/${id}`}>
+								<a class="dmv-block__button" href={`/locations/${id}/`}>
 									See the {byId.get(id)?.data.name.replace(', DC', ' DC')} market data
 								</a>
 							</p>

@@ -147,6 +147,6 @@ const dataAsOf = entry.data.dataAsOf
 </style>
 
 <script>
-	import { attachLoopVideos } from '../../lib/loop-video'
-	attachLoopVideos()
+	import { afterPageLoad, attachLoopVideos } from '../../lib/loop-video'
+	afterPageLoad(() => attachLoopVideos())
 </script>

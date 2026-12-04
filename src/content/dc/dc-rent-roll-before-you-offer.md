@@ -74,7 +74,7 @@ If a pro forma assumes strong rent growth while those rents are slipping, ask fo
 | Delinquency and deposit schedules | Collections quality, deposit liabilities | Old balances carried as collectible |
 | Operating statements and budget | Expense history and current run rate | Year-to-date results far below prior year |
 
-If these records are slow to arrive, price the delay as risk. I wrote more about timing and sequence in my breakdown of the [45-day due diligence window](https://apartmentwealthnavigator.com/insights/apartment-building-due-diligence-45-days).
+If these records are slow to arrive, price the delay as risk. I wrote more about timing and sequence in my breakdown of the [45-day due diligence window](https://apartmentwealthnavigator.com/insights/apartment-building-due-diligence-45-days/).
 
 ## Which expenses should you rebuild before you capitalize NOI?
 
@@ -90,7 +90,7 @@ Use the District's [real property tax database](https://otr.cfo.dc.gov/page/real
 
 Watch for four seller-specific savings: self-management, unpaid family labor, an unusually favorable insurance policy and a related-party contractor. A new owner rarely inherits them. Rebuild management, payroll and insurance on the terms you will have.
 
-Some lines run high instead. Do not accept every line as unavoidable. If a service contract or vendor charge cannot be tied to a record, question it. My [breakdown of NOI levers in a small building](https://apartmentwealthnavigator.com/insights/how-to-increase-noi-small-apartment-building) shows where the savings sit in a small building.
+Some lines run high instead. Do not accept every line as unavoidable. If a service contract or vendor charge cannot be tied to a record, question it. My [breakdown of NOI levers in a small building](https://apartmentwealthnavigator.com/insights/how-to-increase-noi-small-apartment-building/) shows where the savings sit in a small building.
 
 ### Compliance costs
 
@@ -134,11 +134,11 @@ The asking price should hold up against the NOI that survives those cases. If it
 
 ### Use market context carefully
 
-Northmarq reported 16 Washington-area multifamily properties trading for $1.8 billion in the third quarter, and a year-to-date median of $297,800 per unit. That region includes Northern Virginia and suburban Maryland, and the trades skew larger than a 5 to 50 unit building. For a closer read on value, see my post on [what a DC apartment building is worth in 2026](https://apartmentwealthnavigator.com/insights/dc-apartment-building-worth-2026).
+Northmarq reported 16 Washington-area multifamily properties trading for $1.8 billion in the third quarter, and a year-to-date median of $297,800 per unit. That region includes Northern Virginia and suburban Maryland, and the trades skew larger than a 5 to 50 unit building. For a closer read on value, see my post on [what a DC apartment building is worth in 2026](https://apartmentwealthnavigator.com/insights/dc-apartment-building-worth-2026/).
 
 ### Plan the exit while you buy
 
-Whatever you underwrite today is what a future buyer will test. The records you collect at purchase become the start of your sale package. DC's TOPA rules also shape timing on the sell side, which I cover in [selling a DC apartment building and TOPA timing](https://apartmentwealthnavigator.com/insights/selling-dc-apartment-building-topa).
+Whatever you underwrite today is what a future buyer will test. The records you collect at purchase become the start of your sale package. DC's TOPA rules also shape timing on the sell side, which I cover in [selling a DC apartment building and TOPA timing](https://apartmentwealthnavigator.com/insights/selling-dc-apartment-building-topa/).
 
 Have an attorney review the contract and the lease documents before you commit.
 

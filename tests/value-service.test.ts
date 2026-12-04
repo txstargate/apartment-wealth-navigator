@@ -22,7 +22,7 @@ test('free tool and service link both ways, and the schema, index and homepage k
   const home = readFileSync('src/pages/index.astro', 'utf8')
   expect(home).toContain('Five ways I work with apartment owners and buyers')
   expect(home).not.toContain('Three ways I work')
-  for (const href of ['/services/noi', '/services/sale', '/services/refinance', '/services/buy', '/services/value']) {
+  for (const href of ['/services/noi/', '/services/sale/', '/services/refinance/', '/services/buy/', '/services/value/']) {
     expect(home).toContain(`href: '${href}'`)
   }
 })
