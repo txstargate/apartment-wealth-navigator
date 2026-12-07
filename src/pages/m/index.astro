@@ -1,0 +1,465 @@
+---
+// Door A QR landing page (2026-12-07). Every mailed letter prints its own
+// address, /m/<code>/. vercel.json rewrites each code to this one page, so
+// the code stays in the address bar and the submit handler reads it back
+// (src/lib/letter-code.ts). Copy is word for word from the voice-approved
+// brief briefs/door-a-qr-page-and-emails-2026-12-07.md, "The page" section.
+// The page is noindex and kept out of the sitemap: it exists for letter
+// recipients, not search. No FAQ schema on purpose.
+import Base from '../../layouts/Base.astro'
+import { Image } from 'astro:assets'
+import portraitImage from '../../assets/shafiq/portrait-navy.jpg'
+
+const gets = [
+	'One page, read by me.',
+	'Your income and expenses, with nothing skipped.',
+	'Your net operating income (NOI), what your building earns after it pays its bills, as a lender would read it, and what moves it.',
+]
+
+const questions = [
+	{ question: 'Is this confidential?', answer: 'Yes. The numbers stay between us.' },
+	{ question: 'Do I have to list my building?', answer: 'No. There is no listing pitch. If you do not have to sell, I will not tell you to sell.' },
+	{ question: 'What does it cost?', answer: 'Nothing. The one-page read is free.' },
+	{ question: 'What do you need from me?', answer: "Only the address and an email on this page. Then I send you a short list, usually the rent roll and last year's expenses. Send what you have." },
+	{ question: 'What is my building worth?', answer: 'Value follows NOI. The page shows the NOI a lender would use. If you want to talk about price after that, we talk with your numbers in front of us.' },
+]
+---
+
+<Base
+	title="Your Building's NOI, Read Line by Line | Shafiq Hirani"
+	description="Send your building's address. Within two business days of receiving your numbers, you get one page back showing what a lender would see."
+	canonical="https://apartmentwealthnavigator.com/m/"
+	landing
+	noindex
+>
+	<section class="hero" id="send-address">
+		<div class="hero__inner">
+			<div class="hero__copy">
+				<h1>Your rents went flat. Your expenses did not. <span>Any lender will read the difference.</span></h1>
+				<p class="hero__lede">
+					Send me your building's address. I will tell you which numbers I need. Within two business
+					days of receiving them, you get one page back: your income and expenses read line by line,
+					and what a lender would see.
+				</p>
+			</div>
+
+			<div class="hero__form">
+				<form id="door-a-form" class="lead-form" method="post" novalidate>
+					<label for="address">Building address</label>
+					<input id="address" name="property_address" type="text" autocomplete="street-address" required />
+					<label for="email">Email</label>
+					<input id="email" name="email" type="email" autocomplete="email" required />
+					<div class="lead-form__pair">
+						<div>
+							<label for="firstName">First name <span class="lead-form__optional">(optional)</span></label>
+							<input id="firstName" name="first_name" type="text" autocomplete="given-name" />
+						</div>
+						<div>
+							<label for="phone">Phone <span class="lead-form__optional">(optional)</span></label>
+							<input id="phone" name="phone" type="tel" autocomplete="tel" />
+						</div>
+					</div>
+					<input id="website" name="website" type="text" class="hp-field" autocomplete="off" tabindex="-1" aria-hidden="true" />
+					<button type="submit">Send my building's address</button>
+					<p class="lead-form__safety">Free and confidential. No listing pitch and no obligation.</p>
+					<p id="door-a-error" class="lead-form__error" hidden>Something did not send. Email <a href="mailto:shirani@enterprisere.com">shirani@enterprisere.com</a> with your building's address and I will take it from there.</p>
+				</form>
+				<div id="door-a-thanks" class="result-panel" hidden tabindex="-1">
+					<h2>Thank you. I have your address.</h2>
+					<p>Check your email. It lists the numbers I need. Once they arrive, your one page comes back within two business days.</p>
+					<p>You do not have to do anything else today.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="gets">
+		<h2>What you get</h2>
+		<ul class="gets__list">
+			{gets.map((g) => <li>{g}</li>)}
+		</ul>
+	</section>
+
+	<section class="reader">
+		<Image class="reader__image" src={portraitImage} alt="Shafiq Hirani, portrait" widths={[320, 480]} sizes="160px" loading="lazy" />
+		<div class="reader__copy">
+			<h2>Who reads your numbers</h2>
+			<p>
+				I am Shafiq Hirani. I own a building here in DC, with a bakery and coffee shop on the ground
+				floor and five apartments above. This year my insurance rose 12 percent and my tax bill was set
+				to rise about 30 percent. I appealed the tax increase myself, twice, and the second appeal won:
+				no increase. I raised rents 5 percent, on the bakery and the apartments alike. My NOI is on
+				track to rise about 5 percent this year.
+			</p>
+			<p>
+				I have owned more than 110 investment properties across North America. Over the last few years
+				I have helped more than 50 owners increase their NOI.
+			</p>
+			<p class="reader__credentials">
+				Shafiq Hirani, MBA, CCIM<br />
+				Associate Broker, RE/MAX Distinctive Commercial
+			</p>
+		</div>
+	</section>
+
+	<section class="story">
+		<h2>One owner's numbers</h2>
+		<p>
+			One owner has a 22-unit building in Northeast DC and faced a refinance. On my recommendations, he
+			lowered his operating costs and raised his income. His NOI grew $27,000 a year, up 14.6 percent,
+			in time for the refinance.
+		</p>
+	</section>
+
+	<section class="tonight">
+		<h2>Check your own building tonight</h2>
+		<p>
+			Put this year's insurance, tax and water bills next to last year's. If the bills grew by more
+			dollars than your rents did, your NOI fell. That is the first number a lender reads.
+		</p>
+		<a class="cta-button" href="#send-address">Send my building's address</a>
+	</section>
+
+	<section class="questions">
+		<h2>Questions</h2>
+		{
+			questions.map((q) => (
+				<details class="questions__item">
+					<summary>{q.question}</summary>
+					<p>{q.answer}</p>
+				</details>
+			))
+		}
+	</section>
+</Base>
+
+<script>
+	import { buildLeadPayload, submitLead } from '../../lib/ghl'
+	import { isLikelyBot } from '../../lib/antispam'
+	import { letterCodeFrom, letterCodeMessage } from '../../lib/letter-code'
+
+	const form = document.getElementById('door-a-form') as HTMLFormElement
+	const thanks = document.getElementById('door-a-thanks') as HTMLElement
+	const errorLine = document.getElementById('door-a-error') as HTMLElement
+	const field = (id: string) => document.getElementById(id) as HTMLInputElement
+
+	function showThanks() {
+		form.hidden = true
+		thanks.hidden = false
+		thanks.focus({ preventScroll: true })
+		thanks.scrollIntoView({ behavior: 'smooth', block: 'start' })
+	}
+
+	form.addEventListener('submit', async (event) => {
+		event.preventDefault()
+		if (isLikelyBot(field('website').value)) {
+			showThanks()
+			return
+		}
+		if (!form.reportValidity()) return
+		errorLine.hidden = true
+		const code = letterCodeFrom(window.location.pathname, window.location.search)
+		const payload = buildLeadPayload({
+			firstName: field('firstName').value,
+			lastName: '',
+			email: field('email').value.trim(),
+			phone: field('phone').value.trim(),
+			location: field('address').value.trim(),
+			toolName: 'Door A Letter',
+			sourcePage: '/m/',
+			message: letterCodeMessage(code),
+		})
+		try {
+			await submitLead(payload)
+		} catch {
+			errorLine.hidden = false
+			return
+		}
+		showThanks()
+	})
+</script>
+
+<style>
+	.hero {
+		background: var(--color-cream);
+		padding: var(--space-6) var(--space-4) var(--space-7);
+	}
+
+	.hero__inner,
+	.gets,
+	.reader,
+	.story,
+	.tonight,
+	.questions {
+		max-width: 1100px;
+		margin: 0 auto;
+	}
+
+	.hero__inner {
+		display: grid;
+		grid-template-columns: 1.15fr 1fr;
+		gap: var(--space-6);
+		align-items: center;
+	}
+
+	.hero h1 {
+		font-size: var(--text-4xl);
+		margin: 0 0 var(--space-3);
+	}
+
+	.hero h1 span {
+		display: block;
+		color: var(--color-accent-deep);
+	}
+
+	.hero__lede {
+		font-size: var(--text-lg);
+		color: var(--color-slate);
+		margin: 0;
+	}
+
+	.lead-form,
+	.result-panel {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-2);
+		background: var(--color-bg);
+		border: 1px solid var(--color-border);
+		border-radius: 4px;
+		padding: var(--space-5);
+		box-shadow: 0 12px 32px rgba(10, 13, 20, 0.08);
+	}
+
+	.lead-form[hidden],
+	.result-panel[hidden] {
+		display: none;
+	}
+
+	/* Clears the sticky header when the thank-you screen scrolls into view. */
+	.result-panel {
+		scroll-margin-top: 96px;
+	}
+
+	.result-panel h2 {
+		font-size: var(--text-xl);
+		margin: 0;
+	}
+
+	.result-panel p {
+		margin: 0;
+	}
+
+	.lead-form label {
+		font-weight: 600;
+		display: block;
+	}
+
+	.lead-form__optional {
+		font-weight: 400;
+		color: var(--color-slate);
+	}
+
+	/* The honeypot keeps its 1px global box, so it never widens the page. */
+	.lead-form {
+		position: relative;
+	}
+
+	.lead-form input:not(.hp-field) {
+		font-size: var(--text-base);
+		padding: var(--space-2);
+		border: 1px solid var(--color-border);
+		border-radius: 2px;
+		background: var(--color-bg);
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.lead-form__pair {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: var(--space-3);
+	}
+
+	.lead-form__pair > div {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-2);
+	}
+
+	.lead-form button,
+	.cta-button {
+		display: inline-block;
+		background: var(--color-navy);
+		color: var(--color-bg);
+		font-size: var(--text-base);
+		font-weight: 600;
+		text-decoration: none;
+		border: 0;
+		border-radius: 2px;
+		padding: var(--space-3) var(--space-4);
+		cursor: pointer;
+		text-align: center;
+	}
+
+	.lead-form button {
+		margin-top: var(--space-2);
+	}
+
+	.lead-form button:hover,
+	.cta-button:hover {
+		background: var(--color-accent);
+		color: var(--color-obsidian);
+	}
+
+	.lead-form__safety,
+	.lead-form__error {
+		font-size: var(--text-sm);
+		color: var(--color-slate);
+		margin: 0;
+		text-align: center;
+	}
+
+	.lead-form__error {
+		color: #8a2a1f;
+		text-align: left;
+	}
+
+	.gets,
+	.reader,
+	.story,
+	.tonight,
+	.questions {
+		margin-top: var(--space-7);
+		padding: 0 var(--space-4);
+		max-width: 760px;
+	}
+
+	.gets h2,
+	.reader h2,
+	.story h2,
+	.tonight h2,
+	.questions h2 {
+		font-size: var(--text-2xl);
+		margin: 0 0 var(--space-3);
+	}
+
+	.gets__list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: var(--space-3);
+	}
+
+	.gets__list li {
+		border-left: 3px solid var(--color-accent);
+		padding-left: var(--space-3);
+	}
+
+	.reader {
+		display: grid;
+		grid-template-columns: 160px 1fr;
+		gap: var(--space-5);
+		align-items: start;
+		max-width: 900px;
+	}
+
+	.reader__image {
+		display: block;
+		width: 160px;
+		height: 160px;
+		object-fit: cover;
+		border-radius: 50%;
+	}
+
+	.reader__copy p {
+		margin: 0 0 var(--space-3);
+	}
+
+	.reader__credentials {
+		font-weight: 600;
+		color: var(--color-navy);
+	}
+
+	.story {
+		background: var(--color-cream);
+		border-top: 3px solid var(--color-accent);
+		border-radius: 4px;
+		padding: var(--space-5);
+	}
+
+	.story p,
+	.tonight p {
+		margin: 0;
+	}
+
+	.tonight .cta-button {
+		margin-top: var(--space-4);
+	}
+
+	.questions {
+		margin-bottom: var(--space-8);
+	}
+
+	.questions__item {
+		border-top: 1px solid var(--color-border);
+		padding: var(--space-3) 0;
+	}
+
+	.questions__item:last-child {
+		border-bottom: 1px solid var(--color-border);
+	}
+
+	.questions__item summary {
+		font-family: var(--font-headline);
+		font-size: var(--text-lg);
+		color: var(--color-navy);
+		cursor: pointer;
+	}
+
+	.questions__item p {
+		margin: var(--space-2) 0 0;
+		color: var(--color-slate);
+	}
+
+	/* Phone first: the form must start above the fold on a phone, so the
+	   hero tightens and the type steps down. */
+	@media (max-width: 900px) {
+		.hero {
+			padding: var(--space-4) var(--space-3) var(--space-5);
+		}
+
+		.hero__inner,
+		.reader {
+			grid-template-columns: 1fr;
+			gap: var(--space-4);
+		}
+
+		.hero h1 {
+			font-size: 1.6rem;
+			line-height: 1.2;
+			margin-bottom: var(--space-2);
+		}
+
+		.hero__lede {
+			font-size: var(--text-base);
+		}
+
+		.lead-form,
+		.result-panel {
+			padding: var(--space-4);
+		}
+
+		.story {
+			margin-left: var(--space-3);
+			margin-right: var(--space-3);
+		}
+	}
+
+	@media (max-width: 420px) {
+		.lead-form__pair {
+			grid-template-columns: 1fr;
+			gap: var(--space-2);
+		}
+	}
+</style>

@@ -40,6 +40,8 @@ export default defineConfig({
 	integrations: [
 		mdx(),
 		sitemap({
+			// Door A letter page (2026-12-07): /m/ is noindex, so it stays out.
+			filter: (page) => !new URL(page).pathname.startsWith('/m/'),
 			serialize(item) {
 				const lastmod = lastmodFor(item.url, lastmodSources);
 				return lastmod ? { ...item, lastmod } : item;

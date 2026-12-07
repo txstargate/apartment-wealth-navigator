@@ -12,6 +12,7 @@ const pages = [
   'src/pages/get-started.astro',
   'src/pages/contact.astro',
   'src/pages/tools/noi-check.astro',
+  'src/pages/m/index.astro',
 ]
 
 for (const path of pages) {
@@ -30,7 +31,7 @@ for (const path of pages) {
   test(`${path} submit handler imports and calls isLikelyBot`, () => {
     // tools/noi-check.astro sits one directory deeper than the other pages,
     // so its relative import climbs an extra level.
-    const importPath = path === 'src/pages/tools/noi-check.astro' ? '../../lib/antispam' : '../lib/antispam'
+    const importPath = path.split('/').length > 3 ? '../../lib/antispam' : '../lib/antispam'
     expect(source).toContain(`import { isLikelyBot } from '${importPath}'`)
     expect(source).toContain('isLikelyBot(')
   })

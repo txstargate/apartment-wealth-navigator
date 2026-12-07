@@ -16,6 +16,10 @@
       ]
     }
   ],
+  "rewrites": [
+    { "source": "/m/:code", "destination": "/m/" },
+    { "source": "/m/:code/", "destination": "/m/" }
+  ],
   "redirects": [
     {
       "source": "/market-reports/",

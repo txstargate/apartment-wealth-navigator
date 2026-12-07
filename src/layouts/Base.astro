@@ -14,9 +14,11 @@ interface Props {
   ogImage?: string
   /** Lead-magnet landing page: header shows brand and phone only. */
   landing?: boolean
+  /** Keep the page out of search results (meta robots noindex,nofollow). */
+  noindex?: boolean
 }
 
-const { title, description, canonical, ogImage, landing = false } = Astro.props
+const { title, description, canonical, ogImage, landing = false, noindex = false } = Astro.props
 const site = 'https://apartmentwealthnavigator.com'
 const ogImageUrl = ogImage ? (ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`) : undefined
 ---
@@ -36,6 +38,7 @@ const ogImageUrl = ogImage ? (ogImage.startsWith('http') ? ogImage : `${site}${o
 		<title>{title}</title>
 		<meta name="description" content={description} />
 		<link rel="canonical" href={canonical} />
+		{noindex && <meta name="robots" content="noindex,nofollow" />}
 
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content={title} />
