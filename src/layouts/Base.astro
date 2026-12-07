@@ -16,9 +16,11 @@ interface Props {
   landing?: boolean
   /** Keep the page out of search results (meta robots noindex,nofollow). */
   noindex?: boolean
+  /** Header phone for this page only. Other pages keep the site number. */
+  headerPhone?: string
 }
 
-const { title, description, canonical, ogImage, landing = false, noindex = false } = Astro.props
+const { title, description, canonical, ogImage, landing = false, noindex = false, headerPhone } = Astro.props
 const site = 'https://apartmentwealthnavigator.com'
 const ogImageUrl = ogImage ? (ogImage.startsWith('http') ? ogImage : `${site}${ogImage}`) : undefined
 ---
@@ -53,7 +55,7 @@ const ogImageUrl = ogImage ? (ogImage.startsWith('http') ? ogImage : `${site}${o
 		<VercelAnalytics />
 	</head>
 	<body class:list={[{ 'is-landing': landing }]}>
-		<Header minimal={landing} />
+		<Header minimal={landing} phone={headerPhone} />
 		<main>
 			<slot />
 		</main>

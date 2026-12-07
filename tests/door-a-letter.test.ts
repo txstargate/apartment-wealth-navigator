@@ -69,3 +69,11 @@ test('vercel.json rewrites every /m/<code> to the /m/ page and the sitemap skips
   expect(vercel.redirects.some((r: { source: string }) => r.source.startsWith('/m/'))).toBe(false)
   expect(readFileSync('astro.config.mjs', 'utf8')).toContain("startsWith('/m/')")
 })
+
+test('the letter page shows the GHL number in its header, and no other page does', () => {
+  const page = readFileSync('src/pages/m/index.astro', 'utf8')
+  expect(page).toContain('headerPhone="202-760-2977"')
+  expect(page).not.toContain('202-290-1055')
+  // The site header keeps the mobile number as its default.
+  expect(readFileSync('src/components/Header.astro', 'utf8')).toContain("phone ?? '202-290-1055'")
+})

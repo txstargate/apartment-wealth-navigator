@@ -13,10 +13,12 @@ const navItems = [
 // brand and phone only, no menu, so the page has one exit: the form.
 interface Props {
 	minimal?: boolean
+	/** Overrides the header phone on one page, as ten digits with dashes. */
+	phone?: string
 }
-const { minimal = false } = Astro.props
-const phoneNumber = '202-290-1055'
-const phoneHref = 'tel:+12022901055'
+const { minimal = false, phone } = Astro.props
+const phoneNumber = phone ?? '202-290-1055'
+const phoneHref = `tel:+1${phoneNumber.replace(/\D/g, '')}`
 ---
 
 <header class="site-header">

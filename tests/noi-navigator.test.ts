@@ -18,7 +18,7 @@ test('the page posts to the same GHL webhook, tagged NOI Navigator, with an on-p
 
 test('the page is a landing page: minimal header, form in the hero, proof from real cases, FAQ schema', () => {
   expect(page).toMatch(/<Base[\s\S]*?\blanding\b[\s\S]*?>/)
-  expect(readFileSync('src/layouts/Base.astro', 'utf8')).toContain('<Header minimal={landing} />')
+  expect(readFileSync('src/layouts/Base.astro', 'utf8')).toContain('<Header minimal={landing}')
   expect(readFileSync('src/components/Header.astro', 'utf8')).toContain('{!minimal && (')
   expect(page).toContain('buildFaqSchema(faq)')
   expect(page).toContain('<JsonLd data={faqSchema} />')

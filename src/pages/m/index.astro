@@ -4,7 +4,8 @@
 // the code stays in the address bar and the submit handler reads it back
 // (src/lib/letter-code.ts). Copy is word for word from the voice-approved
 // brief briefs/door-a-qr-page-and-emails-2026-12-07.md, "The page" section,
-// aligned to letter Draft 8 on 2026-12-07.
+// now briefs/door-a-qr-page-and-emails-draft4-2026-12-07.md, aligned to the
+// locked letter Draft 17 (2026-12-07). Reply number is the GHL number.
 // The page is noindex and kept out of the sitemap: it exists for letter
 // recipients, not search. No FAQ schema on purpose.
 import Base from '../../layouts/Base.astro'
@@ -14,33 +15,35 @@ import portraitImage from '../../assets/shafiq/portrait-navy.jpg'
 const gets = [
 	'One page, read by me.',
 	'Your income and expenses, with nothing skipped.',
-	'The NOI a lender would use, and the lines that move it.',
+	'The figures a lender or a buyer would adjust.',
+	'Where I would look first to improve what your building earns.',
 ]
 
 const questions = [
 	{ question: 'Is this confidential?', answer: 'Yes. The numbers stay between us.' },
 	{ question: 'Do I have to list my building?', answer: 'No. There is no listing pitch. If you do not have to sell, I will not tell you to sell.' },
-	{ question: 'What does it cost?', answer: 'Nothing. The one-page read is free.' },
-	{ question: 'What do you need from me?', answer: "Only the address and an email on this page. Then I send you a short list, usually the rent roll and last year's expenses. Send what you have." },
-	{ question: 'What is my building worth?', answer: 'Value follows NOI. The page shows the NOI a lender would use. If you want to talk about price after that, we talk with your numbers in front of us.' },
+	{ question: 'What does it cost?', answer: 'Nothing. The one-page review is free.' },
+	{ question: 'What do you need from me?', answer: "Only the address and an email on this page. Then I ask for your rent roll and last year's income and expenses. You can decide later whether to share them." },
+	{ question: 'What is my building worth?', answer: 'Value follows NOI. The review shows which figures a lender or a buyer would adjust. If you want to talk about price after that, we talk with your numbers in front of us.' },
 ]
 ---
 
 <Base
 	title="Your Building's NOI, Read Line by Line | Shafiq Hirani"
-	description="If a lender read your building's numbers tomorrow, would you like what it saw? Send the address and get one page back within two business days of your numbers."
+	description="If a lender or a buyer read your building's numbers tomorrow, would you like what they saw? Send the address and get a free, confidential one-page review within two business days of your numbers."
 	canonical="https://apartmentwealthnavigator.com/m/"
 	landing
 	noindex
+	headerPhone="202-760-2977"
 >
 	<section class="hero" id="send-address">
 		<div class="hero__inner">
 			<div class="hero__copy">
-				<h1>If a lender read your building's numbers tomorrow, <span>would you like what it saw?</span></h1>
+				<h1>If a lender or a buyer read your building's numbers tomorrow, <span>would you like what they saw?</span></h1>
 				<p class="hero__lede">
-					Send me your building's address. I will tell you which numbers I need. Within two business
-					days of receiving them, you get one page back: your income and expenses read line by line,
-					and the number a lender would use.
+					Send me your building's address. I will ask for your rent roll and last year's income and expenses. Within two business days of
+					receiving them, you get a free, confidential one-page review. It shows which figures a lender
+					or a buyer would adjust, and where I would look first to improve what your building earns.
 				</p>
 			</div>
 
@@ -62,12 +65,13 @@ const questions = [
 					</div>
 					<input id="website" name="website" type="text" class="hp-field" autocomplete="off" tabindex="-1" aria-hidden="true" />
 					<button type="submit">Send my building's address</button>
-					<p class="lead-form__safety">Free and confidential. No listing pitch and no obligation.</p>
+					<p class="lead-form__safety">Free and confidential. No listing pitch and no obligation. You can decide later whether to share the numbers.</p>
+					<p class="lead-form__safety lead-form__text">Prefer to text? Text me your building's street address at <a href="sms:+12027602977">202-760-2977</a>.</p>
 					<p id="door-a-error" class="lead-form__error" hidden>Something did not send. Email <a href="mailto:shirani@enterprisere.com">shirani@enterprisere.com</a> with your building's address and I will take it from there.</p>
 				</form>
 				<div id="door-a-thanks" class="result-panel" hidden tabindex="-1">
 					<h2>Thank you. I have your address.</h2>
-					<p>Check your email. It lists the numbers I need. Once they arrive, your one page comes back within two business days.</p>
+					<p>Check your email. It lists the numbers I need. When you send them, your one-page review comes back within two business days.</p>
 					<p>You do not have to do anything else today.</p>
 				</div>
 			</div>
@@ -84,9 +88,9 @@ const questions = [
 	<section class="story">
 		<h2>One owner's numbers</h2>
 		<p>
-			A 22-unit owner in Northeast DC faced that question before his refinance. On my recommendations,
+			One owner has a 22-unit building in Northeast DC. Before his refinance, on my recommendations,
 			he lowered his operating costs and raised his income. His NOI grew $27,000 a year, up 14.6
-			percent, in time.
+			percent, in time for the refinance.
 		</p>
 	</section>
 
@@ -97,10 +101,7 @@ const questions = [
 			<p>
 				I am Shafiq Hirani. I own a building here in DC, with a bakery and coffee shop on the ground
 				floor and five apartments above. This year my insurance rose 12 percent, and my tax bill was set
-				to rise about 30 percent. I filed both appeals myself. The first brought no reduction. The second
-				won: no increase. Market rents on small DC apartment buildings rose less than half of one
-				percent last year. I raised mine 5 percent, on the bakery and the apartments alike. My NOI is
-				on track to rise about 5 percent this year.
+				to rise about 30 percent. I appealed the tax myself, twice, and won: no increase.
 			</p>
 			<p>
 				I have owned more than 110 investment properties across North America. Over the last few years
@@ -114,10 +115,15 @@ const questions = [
 	</section>
 
 	<section class="tonight">
-		<h2>The number a lender will use</h2>
+		<h2>The number a lender or a buyer will use</h2>
 		<p>
-			Before a lender sizes a loan, it takes off a vacancy allowance, a management fee even if you
-			manage the building yourself, and reserves. You want to know that number before the lender does.
+			Take the cost of managing the building. If you collect the rent and handle repairs yourself, a
+			lender may still budget for a manager when it decides how much to lend. A buyer who plans to hire
+			one may build that cost into an offer. A lender may also take off a vacancy allowance and reserves.
+		</p>
+		<p>
+			The NOI that is left sets the loan, and it sets the price. You want to know that number before
+			they do.
 		</p>
 		<a class="cta-button" href="#send-address">Send my building's address</a>
 	</section>
@@ -393,6 +399,10 @@ const questions = [
 	.story p,
 	.tonight p {
 		margin: 0;
+	}
+
+	.tonight p + p {
+		margin-top: var(--space-3);
 	}
 
 	.tonight .cta-button {
