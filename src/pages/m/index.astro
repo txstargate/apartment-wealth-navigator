@@ -3,7 +3,8 @@
 // address, /m/<code>/. vercel.json rewrites each code to this one page, so
 // the code stays in the address bar and the submit handler reads it back
 // (src/lib/letter-code.ts). Copy is word for word from the voice-approved
-// brief briefs/door-a-qr-page-and-emails-2026-12-07.md, "The page" section.
+// brief briefs/door-a-qr-page-and-emails-2026-12-07.md, "The page" section,
+// aligned to letter Draft 8 on 2026-12-07.
 // The page is noindex and kept out of the sitemap: it exists for letter
 // recipients, not search. No FAQ schema on purpose.
 import Base from '../../layouts/Base.astro'
@@ -13,7 +14,7 @@ import portraitImage from '../../assets/shafiq/portrait-navy.jpg'
 const gets = [
 	'One page, read by me.',
 	'Your income and expenses, with nothing skipped.',
-	'Your net operating income (NOI), what your building earns after it pays its bills, as a lender would read it, and what moves it.',
+	'The NOI a lender would use, and the lines that move it.',
 ]
 
 const questions = [
@@ -27,7 +28,7 @@ const questions = [
 
 <Base
 	title="Your Building's NOI, Read Line by Line | Shafiq Hirani"
-	description="Send your building's address. Within two business days of receiving your numbers, you get one page back showing what a lender would see."
+	description="If a lender read your building's numbers tomorrow, would you like what it saw? Send the address and get one page back within two business days of your numbers."
 	canonical="https://apartmentwealthnavigator.com/m/"
 	landing
 	noindex
@@ -35,11 +36,11 @@ const questions = [
 	<section class="hero" id="send-address">
 		<div class="hero__inner">
 			<div class="hero__copy">
-				<h1>Your rents went flat. Your expenses did not. <span>Any lender will read the difference.</span></h1>
+				<h1>If a lender read your building's numbers tomorrow, <span>would you like what it saw?</span></h1>
 				<p class="hero__lede">
 					Send me your building's address. I will tell you which numbers I need. Within two business
 					days of receiving them, you get one page back: your income and expenses read line by line,
-					and what a lender would see.
+					and the number a lender would use.
 				</p>
 			</div>
 
@@ -80,16 +81,26 @@ const questions = [
 		</ul>
 	</section>
 
+	<section class="story">
+		<h2>One owner's numbers</h2>
+		<p>
+			A 22-unit owner in Northeast DC faced that question before his refinance. On my recommendations,
+			he lowered his operating costs and raised his income. His NOI grew $27,000 a year, up 14.6
+			percent, in time.
+		</p>
+	</section>
+
 	<section class="reader">
 		<Image class="reader__image" src={portraitImage} alt="Shafiq Hirani, portrait" widths={[320, 480]} sizes="160px" loading="lazy" />
 		<div class="reader__copy">
 			<h2>Who reads your numbers</h2>
 			<p>
 				I am Shafiq Hirani. I own a building here in DC, with a bakery and coffee shop on the ground
-				floor and five apartments above. This year my insurance rose 12 percent and my tax bill was set
-				to rise about 30 percent. I appealed the tax increase myself, twice, and the second appeal won:
-				no increase. I raised rents 5 percent, on the bakery and the apartments alike. My NOI is on
-				track to rise about 5 percent this year.
+				floor and five apartments above. This year my insurance rose 12 percent, and my tax bill was set
+				to rise about 30 percent. I filed both appeals myself. The first brought no reduction. The second
+				won: no increase. Market rents on small DC apartment buildings rose less than half of one
+				percent last year. I raised mine 5 percent, on the bakery and the apartments alike. My NOI is
+				on track to rise about 5 percent this year.
 			</p>
 			<p>
 				I have owned more than 110 investment properties across North America. Over the last few years
@@ -102,20 +113,11 @@ const questions = [
 		</div>
 	</section>
 
-	<section class="story">
-		<h2>One owner's numbers</h2>
-		<p>
-			One owner has a 22-unit building in Northeast DC and faced a refinance. On my recommendations, he
-			lowered his operating costs and raised his income. His NOI grew $27,000 a year, up 14.6 percent,
-			in time for the refinance.
-		</p>
-	</section>
-
 	<section class="tonight">
-		<h2>Check your own building tonight</h2>
+		<h2>The number a lender will use</h2>
 		<p>
-			Put this year's insurance, tax and water bills next to last year's. If the bills grew by more
-			dollars than your rents did, your NOI fell. That is the first number a lender reads.
+			Before a lender sizes a loan, it takes off a vacancy allowance, a management fee even if you
+			manage the building yourself, and reserves. You want to know that number before the lender does.
 		</p>
 		<a class="cta-button" href="#send-address">Send my building's address</a>
 	</section>
