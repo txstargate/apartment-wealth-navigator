@@ -4,7 +4,7 @@ seoTitle: "What to Check Before Hiring a DC Apartment Building Broker"
 description: "A DC apartment building broker should reconcile your rent roll, leases, and trailing 12 months before pricing any sale or refinance of your building."
 pillar: sale
 publishDate: 2026-12-04
-draft: true
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/dc-apartment-building-broker-checks.jpg
 coverAlt: "A round wooden meeting table with two empty chairs and printed documents in a quiet room."
