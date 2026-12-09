@@ -4,7 +4,7 @@ seoTitle: "DC Apartment Loan Early Payoff: Cost vs Refinancing"
 description: "Paying off a DC apartment loan early costs what your note says: step-down, yield maintenance, or defeasance. Here is how to compare it to refinancing."
 pillar: refinance
 publishDate: 2026-12-09
-draft: true
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/dc-apartment-loan-early-payoff.jpg
 coverAlt: "An illustration of a balance scale weighing a key against a calendar page."
