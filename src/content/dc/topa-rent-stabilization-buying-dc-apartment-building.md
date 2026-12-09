@@ -5,7 +5,7 @@ description: "TOPA can add months to a DC apartment purchase, and rent stabiliza
 pillar: buy
 youtubeId: "RRF4pgpRUPc"
 publishDate: 2026-12-08
-draft: true
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/topa-rent-stabilization-buying-dc-apartment-building.jpg
 coverAlt: "A four-story red brick apartment building with bay windows and a black iron courtyard gate on a quiet Washington DC street."
