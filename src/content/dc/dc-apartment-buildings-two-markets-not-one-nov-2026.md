@@ -7,7 +7,7 @@ youtubeId: "QhMSco3wx4w"
 coverImage: ../../assets/covers/dc-apartment-buildings-two-markets-not-one-nov-2026.jpg
 coverAlt: "A narrow three-story red brick rowhouse conversion beside a larger five-story brick apartment building on a quiet Washington DC street."
 publishDate: 2026-12-09
-draft: true
+draft: false
 inlineCtas: true
 faq:
   - question: "Did DC apartment building values recover in 2026?"
