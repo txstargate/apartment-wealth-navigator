@@ -4,7 +4,7 @@ seoTitle: "DC Rent Stabilization Records and Your Building's Income"
 description: "Registration, rent history and lease records set an apartment building's income in a buyer's model. Here are the DC documents to verify first."
 pillar: noi
 publishDate: 2026-12-07
-draft: true
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/apartment-buildings-income-dc-rent.jpg
 coverAlt: "A paper rent ledger open on a wooden table beside brass calipers, a ruler and a pencil."
