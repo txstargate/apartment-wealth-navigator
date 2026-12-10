@@ -19,7 +19,7 @@ faq:
   - question: "Do Virginia and Maryland have the same rules?"
     answer: "No. TOPA and DC rent stabilization are District rules. Virginia does not generally authorize local rent control for private market-rate housing, while Montgomery County and Prince George's County each have their own rent stabilization rules and exemptions. These rules change. Have an attorney licensed where the property sits confirm the current version before you underwrite."
   - question: "Should I walk away from a DC deal when a TOPA notice arrives?"
-    answer: "Not by default. Have your DC attorney guide any contact with tenants, because the law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them decide for themselves. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed, the tenants waived their remaining TOPA timelines, and the buyer kept her rate lock, with an attorney advising throughout."
+    answer: "Not by default. Have your DC attorney guide any contact with tenants, because the law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them decide for themselves. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed. The seller delivered the Offer of Sale, the tenants did not buy, and the buyer kept her rate lock, with an attorney advising throughout."
 ---
 
 # TOPA and Rent Control: DC's Rules That Change Your Deal
@@ -94,7 +94,7 @@ This covers Steps 1 and 2 on the free Deal Stress Test checklist. Step 1 has the
 
 Our attorney advised us throughout. With that guidance, we met the tenant association president in the building's courtyard, with pizza and copies of the structural reports.
 
-The tenants did not want to buy the building. They were afraid a new landlord would ignore the old boiler and push them out through neglect. So we wrote their concerns into a covenant recorded with the deed: keep the building stabilized, keep rent increases predictable for three years, and replace the boiler on taking title. In exchange, the tenants signed a waiver of their remaining TOPA timelines.
+The tenants did not want to buy the building. They were afraid a new landlord would ignore the old boiler and push them out through neglect. So we wrote their concerns into a covenant recorded with the deed: keep the building stabilized, keep rent increases predictable for three years, and replace the boiler on taking title. The seller delivered the Offer of Sale, and the tenants did not buy.
 
 Rebecca kept her rate lock, avoided $15,000 in extension fees, and took over a fully occupied building on Day One. She got there without a legal fight, through listening, facts and commitments she could keep. Those commitments protect the tenants' housing and her income at the same time. She went from asking whether to walk to closing with her financing intact. This is a real client story, used with permission, and results vary.
 
@@ -118,7 +118,7 @@ No. TOPA and DC rent stabilization are District rules. Virginia does not general
 
 ### Should I walk away from a DC deal when a TOPA notice arrives?
 
-Not by default. Have your DC attorney guide any contact with tenants, because the law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them decide for themselves. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed, the tenants waived their remaining TOPA timelines, and the buyer kept her rate lock, with an attorney advising throughout.
+Not by default. Have your DC attorney guide any contact with tenants, because the law requires disclosures about your interest in the deal and the tenants' right to independent help. If a meeting is appropriate, listen to what residents need and let them decide for themselves. On one five-unit building the tenants' real concern was an old boiler. The commitments went into a covenant recorded with the deed. The seller delivered the Offer of Sale, the tenants did not buy, and the buyer kept her rate lock, with an attorney advising throughout.
 
 ## Next step
 
