@@ -3,7 +3,6 @@ title: "TOPA and Rent Control: DC's Rules That Change Your Deal"
 seoTitle: "Buying a DC Apartment Building: TOPA and Rent Control"
 description: "TOPA can add months to a DC apartment purchase, and rent stabilization can cap your rent growth. Learn five moves to make before you sign."
 pillar: buy
-youtubeId: "RRF4pgpRUPc"
 publishDate: 2026-12-08
 draft: false
 inlineCtas: true
