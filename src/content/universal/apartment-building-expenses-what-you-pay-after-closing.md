@@ -7,7 +7,7 @@ youtubeId: "TboRl84n8t0"
 coverImage: ../../assets/covers/apartment-building-expenses-what-you-pay-after-closing.jpg
 coverAlt: "A three-story red brick apartment building with bay windows, a black front door, a gray utility meter box and a boiler vent at street level."
 publishDate: 2026-12-10
-draft: true
+draft: false
 inlineCtas: true
 faq:
   - question: "Why are a seller's expenses different from what I will pay after closing?"
