@@ -4,7 +4,7 @@ seoTitle: "DC Rental Accommodations Registration: Records Check"
 description: "Before you refinance or sell a DC apartment building, reconcile your deed, business license and RentRegistry record to the rent roll."
 pillar: refinance
 publishDate: 2026-12-11
-draft: true
+draft: false
 inlineCtas: true
 coverImage: ../../assets/covers/rental-accommodations-registration-dc.jpg
 coverAlt: "Gray metal filing cabinets with one drawer open showing folders."
