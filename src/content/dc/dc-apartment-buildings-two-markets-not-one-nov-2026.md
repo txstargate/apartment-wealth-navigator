@@ -11,7 +11,7 @@ draft: false
 inlineCtas: true
 faq:
   - question: "Did DC apartment building values recover in 2026?"
-    answer: "No. The raw median price per unit rose 2.6% to $197,500, but a raw median moves with whatever happens to sell. My quality-adjusted index for 3 to 20 unit buildings reads 85.3 in Q3. That is flat year over year and about 15 points below its Q1 2024 base of 100."
+    answer: "No. The raw median price per unit rose 2.6% to $197,500, but a raw median moves with whatever happens to sell. My quality-adjusted index for 3 to 20 unit buildings reads 82.5 in Q3. That is down 2.7% year over year and 17.5 points below its Q1 2024 base of 100."
   - question: "What is the median price per unit for a small DC apartment building?"
     answer: "It depends on size. A 3 to 4 unit building sold at a median of $219,000 per unit, against $217,500 the year before. A 5 to 20 unit building sold at a median of $135,000 per unit, against $121,875 the year before. The blended $197,500 describes neither class."
   - question: "How long does it take to sell a small DC apartment building?"
@@ -22,13 +22,15 @@ faq:
     answer: "Yes, by a wide margin. Over three years, Trinidad is down 19.5% per unit and Brooklyn is up 8.4%. That is a spread of about 28 points inside one city, so your submarket sets your number more than the citywide median does."
 ---
 
+**Correction, December 31, 2026:** This article first gave the Q3 2026 value index for 3 to 20 unit buildings as 85.3, flat year over year. Corrected, it reads 82.5, down 2.7%. The sales counts and medians below are as of November 5, 2026. See the [December report](https://apartmentwealthnavigator.com/market-report/2026-12-dc/) for newer figures.
+
 Small DC apartment buildings now trade as two markets. A 3 to 4 unit building sold at a median of $219,000 per unit. A 5 to 20 unit building sold at a median of $135,000 per unit. The blended citywide median of $197,500 per unit, up 2.6% on paper, describes neither one.
 
 ## Key takeaways
 
 - My closed comps show 163 buildings of 3 to 20 units sold in the 12 months to November 5, 2026, down 24% from 215 the year before.
 - 3 to 4 unit sales fell 8%. 5 to 20 unit sales fell 48%.
-- The rise in the median is not a recovery. My quality-adjusted index reads 85.3 in Q3, flat year over year.
+- The rise in the median is not a recovery. My quality-adjusted index reads 82.5 in Q3, down 2.7% year over year.
 - Your submarket moves your number more than the citywide median does. Three-year price changes spread about 28 points.
 - Value your building from your own class's number, never from the blend.
 
@@ -60,9 +62,9 @@ So which one is yours? Start from that number, never the blend.
 
 ### Is the rise in the median a recovery?
 
-No. A raw median moves with whatever happens to sell. My quality-adjusted index strips out that mix. For 3 to 20 units, it reads 85.3 in Q3. That is flat year over year and about 15 points below its Q1 2024 base of 100. The 3 to 4 unit class reads slightly lower.
+No. A raw median moves with whatever happens to sell. My quality-adjusted index strips out that mix. For 3 to 20 units, it reads 82.5 in Q3. That is down 2.7% year over year and 17.5 points below its Q1 2024 base of 100. The 3 to 4 unit class reads 83.6, down 2.1%.
 
-The 5 to 20 unit class has no index at all, because its base quarter holds only six sales. Values are flat. They have not recovered.
+The 5 to 20 unit class has no index at all, because its base quarter holds only six sales. Values slipped. They have not recovered.
 
 ### How close to asking price are buildings selling?
 
@@ -122,7 +124,7 @@ If you own a 5 to 20 unit building, you face the thinnest set of comps behind an
 
 ### Did DC apartment building values recover in 2026?
 
-No. The raw median price per unit rose 2.6% to $197,500, but a raw median moves with whatever happens to sell. My quality-adjusted index for 3 to 20 unit buildings reads 85.3 in Q3. That is flat year over year and about 15 points below its Q1 2024 base of 100.
+No. The raw median price per unit rose 2.6% to $197,500, but a raw median moves with whatever happens to sell. My quality-adjusted index for 3 to 20 unit buildings reads 82.5 in Q3. That is down 2.7% year over year and 17.5 points below its Q1 2024 base of 100.
 
 ### What is the median price per unit for a small DC apartment building?
 
