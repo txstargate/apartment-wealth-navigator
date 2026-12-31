@@ -1,0 +1,42 @@
+# Publishes queued articles each morning without anyone's computer.
+# Builds and tests first; a failed run pushes nothing and GitHub emails about it.
+name: Publish queued articles
+
+on:
+  schedule:
+    # 8:07 AM Eastern (12:07 UTC in summer, 13:07 in winter), with later tries
+    # in case GitHub drops or delays one. Running twice changes nothing.
+    - cron: '7 12,13,14,16 * * *'
+  workflow_dispatch:
+  push:
+    branches: [publish-test]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-queued
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: due
+        run: node scripts/publish-due.mjs
+      - if: steps.due.outputs.changed != ''
+        run: |
+          npm ci
+          npx astro build
+          npx vitest run
+      - if: steps.due.outputs.changed != ''
+        run: |
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git commit -am "Publish queued articles"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
