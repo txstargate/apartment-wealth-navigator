@@ -4,9 +4,9 @@ name: Publish queued articles
 
 on:
   schedule:
-    # 8:07 AM Eastern (12:07 UTC in summer, 13:07 in winter), with later tries
-    # in case GitHub drops or delays one. Running twice changes nothing.
-    - cron: '7 12,13,14,16 * * *'
+    # From about 8:17 AM Eastern until mid-afternoon. GitHub delays and drops
+    # timed runs, so there are many tries. A run with nothing due changes nothing.
+    - cron: '17,47 12-20 * * *'
   workflow_dispatch:
   push:
     branches: [publish-test]
