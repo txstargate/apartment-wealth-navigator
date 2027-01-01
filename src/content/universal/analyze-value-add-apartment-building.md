@@ -4,8 +4,8 @@ seoTitle: "How to Analyze a Value-Add Apartment Building"
 description: "A $400,000 value-add upside can shrink to $140,000 after one inspection. Price the work, the lost rent and the risk before you pay for it."
 pillar: buy
 youtubeId: "xyCSKr9D7Sw"
-publishDate: 2027-01-03
-draft: true
+publishDate: 2027-01-01
+draft: false
 inlineCtas: true
 faq:
   - question: "What does value-add mean in an apartment building?"

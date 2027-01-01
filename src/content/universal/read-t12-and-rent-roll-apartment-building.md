@@ -4,8 +4,8 @@ seoTitle: "How to Read a T12 and Rent Roll for an Apartment Building"
 description: "Check a seller's T12 and rent roll against bank deposits, leases, the prior year and the certificate of occupancy before due diligence ends."
 pillar: buy
 youtubeId: "jx2_uIDNRr0"
-publishDate: 2027-01-02
-draft: true
+publishDate: 2027-01-01
+draft: false
 inlineCtas: true
 faq:
   - question: "What is the difference between a T12 and a rent roll?"

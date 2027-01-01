@@ -3,8 +3,8 @@ title: "DC Class 1A Property Tax: Where It Fits in Your Expense Review"
 seoTitle: "DC Class 1A Tax in Your Apartment Building Expense Review"
 description: "DC taxes an apartment building on assessed value, not income. Check the Class 1A bill against your operating statements before a refinance or sale."
 pillar: noi
-publishDate: 2027-01-06
-draft: true
+publishDate: 2027-01-01
+draft: false
 inlineCtas: true
 faq:
   - question: "What does Class 1A mean on a DC apartment building's tax bill?"

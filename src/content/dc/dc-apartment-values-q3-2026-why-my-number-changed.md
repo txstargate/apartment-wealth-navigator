@@ -4,8 +4,8 @@ seoTitle: "DC Apartment Values: Why My Q3 2026 Number Changed"
 description: "I published my Q3 index for small DC apartment buildings at 85.3. Corrected, it reads 82.5. Here are the four data fixes and the check to run on your building."
 pillar: valuation
 youtubeId: "s9jznpBkh7c"
-publishDate: 2027-01-05
-draft: true
+publishDate: 2027-01-01
+draft: false
 inlineCtas: true
 faq:
   - question: "Why did the Q3 2026 index change from 85.3 to 82.5?"

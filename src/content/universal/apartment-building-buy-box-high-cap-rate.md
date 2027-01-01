@@ -5,7 +5,7 @@ description: "A high cap rate is often pay for work you have not priced. Answer 
 pillar: buy
 youtubeId: "UwKU7DkHdsQ"
 publishDate: 2027-01-01
-draft: true
+draft: false
 inlineCtas: true
 faq:
   - question: "What is a buy box for an apartment building?"

@@ -4,8 +4,8 @@ seoTitle: "Apartment Building Offer Strategy: Terms That Beat Price"
 description: "Price decides what you pay today. Terms decide who carries the risk you have not found yet. Seven steps to an offer that protects you after you sign."
 pillar: buy
 youtubeId: "hLtdFuAkRO8"
-publishDate: 2027-01-04
-draft: true
+publishDate: 2027-01-01
+draft: false
 inlineCtas: true
 faq:
   - question: "What is a contingency in a real estate offer?"
